@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-26T14:00:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="d2_hardware_gpio" name="2. Phan cung &amp; GPIO ESP32">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="SƠ ĐỒ KHỐI PHẦN CỨNG CHI TIẾT VÀ ÁNH XẠ CHÂN GPIO TRÊN ESP32-WROOM" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontFamily=Helvetica;fontColor=#1C2833;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1080" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;KHỐI NGUỒN ĐA MỨC &amp;amp; BẢO VỆ&lt;/b&gt;&lt;br/&gt;Pin Li-ion 7.4–12V → 2×L298N | Buck 5V → SG90, HC-SR04 | 3.3V → ESP32, 4×Encoder | Chung GND" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="260" y="75" width="650" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;VI ĐIỀU KHIỂN TRUNG TÂM&lt;br/&gt;ESP32-WROOM-32&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Dual-Core 240 MHz&lt;br/&gt;• MicroPython (asyncio)&lt;br/&gt;• Wi-Fi AP (CR7-GOAT, ch.11)&lt;br/&gt;• 12 GPIO Out/PWM (L298N)&lt;br/&gt;• 4 GPIO Input-only (Encoder)&lt;br/&gt;• 3 GPIO (SG90 + HC-SR04)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#1E5AA8;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="430" y="220" width="290" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;L298N TRÊN (2 BÁNH TRƯỚC)&lt;/b&gt;&lt;br/&gt;• upper_a → Trước trái (FL):&lt;br/&gt;  IN1=GPIO27, IN2=GPIO26, ENA=GPIO14&lt;br/&gt;• upper_b → Trước phải (FR):&lt;br/&gt;  IN3=GPIO25, IN4=GPIO33, ENB=GPIO32&lt;br/&gt;(motor_inverted = True)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="290" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;L298N DƯỚI (2 BÁNH SAU)&lt;/b&gt;&lt;br/&gt;• lower_a → Sau phải (RR):&lt;br/&gt;  IN1=GPIO17, IN2=GPIO16, ENA=GPIO22&lt;br/&gt;• lower_b → Sau trái (RL):&lt;br/&gt;  IN3=GPIO4, IN4=GPIO21, ENB=GPIO19&lt;br/&gt;(motor_inverted = False)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="290" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;4× ENCODER QUANG (20 KHE, 3.3V)&lt;/b&gt;&lt;br/&gt;• Trước trái (FL)  → GPIO39&lt;br/&gt;• Trước phải (FR) → GPIO36&lt;br/&gt;• Sau trái (RL)    → GPIO35&lt;br/&gt;• Sau phải (RR)   → GPIO34&lt;br/&gt;(Ngắt cạnh lên 1x, lọc 4000 µs)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d0cee2;strokeColor=#56517e;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="200" width="300" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;CỤM QUÉT VẬT CẢN (5V NGOÀI)&lt;/b&gt;&lt;br/&gt;• Servo SG90: S → GPIO23 (PWM 50Hz)&lt;br/&gt;• HC-SR04: TRIG → GPIO13&lt;br/&gt;• HC-SR04: ECHO → Cầu chia áp&lt;br/&gt;  1kΩ/(1kΩ+1kΩ) (5V→3.33V) → GPIO18" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="380" width="300" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;GIAO TIẾP WI-FI AP (192.168.4.1) &amp;amp; HMI&lt;/b&gt;&lt;br/&gt;Web Dashboard (Joystick, Bản đồ 2D, Biểu đồ RPM) + Camera IP iPhone (192.168.4.2:8080/stream.mjpg)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="200" y="610" width="760" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="3.3V / 5V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="7.4–12V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="3.3V / 5V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="6 GPIO (FL, FR)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="6 GPIO (RR, RL)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="4× IRQ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#56517e;strokeWidth=1.8;fontColor=#56517e;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="GPIO23, 13 / 18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Wi-Fi 2.4 GHz (HTTP REST JSON)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=1.8;fontColor=#7D3C98;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

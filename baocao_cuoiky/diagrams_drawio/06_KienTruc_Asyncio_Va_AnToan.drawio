@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-26T14:00:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="d6_asyncio_failsafe" name="6. Kien truc Asyncio &amp; An toan">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="KIẾN TRÚC PHẦN MỀM ĐA TÁC VỤ ASYNCIO &amp;amp; CƠ CHẾ AN TOÀN TRÊN ESP32" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontFamily=Helvetica;fontColor=#1C2833;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1080" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;KHỞI ĐỘNG HỆ THỐNG (main.py → build_robot())&lt;/b&gt;&lt;br/&gt;1. validate_hardware() → 2. Khởi tạo 4×Wheel &amp;amp; Scanner → 3. Kết nối Wi-Fi AP (PM_NONE) → 4. boot_info (Reset/Brownout)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="85" width="1020" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;TÁC VỤ 1: VÒNG ĐIỀU KHIỂN THỜI GIAN THỰC (20 Hz)&lt;/b&gt;&lt;br/&gt;• control_loop(robot) — chu kỳ chuẩn 50 ms&lt;br/&gt;• Đo dt thực (ticks_diff), không chạy burst khi trễ&lt;br/&gt;• Thứ tự cập nhật: Timeout → Scanner → 4×Wheel PID → Odometry&lt;br/&gt;• Định kỳ mỗi 1 s (20 chu kỳ): gọi gc.collect() chống phân mảnh RAM" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#1E5AA8;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="220" width="470" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;TÁC VỤ 2: HTTP WEB SERVER BẤT ĐỒNG BỘ&lt;/b&gt;&lt;br/&gt;• SocketServer non-blocking (http_transport.py)&lt;br/&gt;• Tối đa 4 phiên đăng nhập (Bearer Token), 1 phiên giữ xe&lt;br/&gt;• Stream file index.html theo khối 1 KB (tiết kiệm RAM)&lt;br/&gt;• JsonBuffer cấp phát tĩnh 3072 B cho /api/status&lt;br/&gt;• Lỗi I/O (EIO): dừng xe &amp;amp; tự khôi phục socket lắng nghe" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d0cee2;strokeColor=#56517e;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="620" y="220" width="470" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;NGẮT PHẦN CỨNG (HARDWARE IRQ)&lt;/b&gt;&lt;br/&gt;• 4 kênh Encoder GPIO 39, 34, 35, 36 (Pin.IRQ_RISING)&lt;br/&gt;• Xử lý siêu nhẹ: chỉ lọc Δt ≥ 4000 µs và tăng biến đếm nguyên" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="510" width="470" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;LỚP BẢO VỆ NGOÀI CÙNG (FAIL-SAFE &amp;amp; CLEANUP)&lt;/b&gt;&lt;br/&gt;• try...finally bao ngoài asyncio.run() trong main.py&lt;br/&gt;• Mọi ngoại lệ / Ctrl+C đều gọi robot.close() → tắt PWM/L298N&lt;br/&gt;• Giữ cảnh báo Brownout trên Web tới khi người lái xác nhận" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=left;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="620" y="510" width="470" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.8;fontColor=#333333;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.8;fontColor=#333333;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Trạng thái &amp; Lệnh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=1.8;fontColor=#7D3C98;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Đếm xung nguyên" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D35400;strokeWidth=1.8;fontColor=#D35400;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="6" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Lỗi EIO / Ngoại lệ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Lỗi vòng lặp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;dashed=1;exitX=0.9;exitY=1;exitDx=0;exitDy=0;entryX=0.1;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
