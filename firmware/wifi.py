@@ -5,31 +5,20 @@ import network
 
 
 async def connect_wifi(config):
-    if config.WIFI_MODE == 'AP':
-        if len(config.AP_PASSWORD) < 8:
-            raise ValueError('AP_PASSWORD can it nhat 8 ky tu')
-        network.WLAN(network.STA_IF).active(False)
-        wlan = network.WLAN(network.AP_IF)
-        wlan.active(True)
-        wlan.config(essid=config.AP_SSID, password=config.AP_PASSWORD, authmode=3,
-                    channel=config.AP_CHANNEL)
-        print('Wi-Fi:', config.AP_SSID)
-    elif config.WIFI_MODE == 'STA':
-        if not config.WIFI_SSID:
-            raise ValueError('Can dien WIFI_SSID')
-        network.WLAN(network.AP_IF).active(False)
-        wlan = network.WLAN(network.STA_IF)
-        wlan.active(True)
-        disable_power_save(wlan, config)
-        wlan.connect(config.WIFI_SSID, config.WIFI_PASSWORD)
-        started = time.ticks_ms()
-        while not wlan.isconnected():
-            if time.ticks_diff(time.ticks_ms(), started) > config.CONNECT_TIMEOUT_SECONDS * 1000:
-                wlan.disconnect()
-                raise RuntimeError('Wi-Fi connection timeout')
-            await asyncio.sleep_ms(100)
-    else:
-        raise ValueError('WIFI_MODE phai la AP hoac STA')
+    """Ket noi vao Wi-Fi phong (WIFI_SSID trong config.py)."""
+    if not config.WIFI_SSID:
+        raise ValueError('Can dien WIFI_SSID')
+    network.WLAN(network.AP_IF).active(False)   # tat han Wi-Fi tu phat cua ESP32
+    wlan = network.WLAN(network.STA_IF)
+    wlan.active(True)
+    disable_power_save(wlan, config)
+    wlan.connect(config.WIFI_SSID, config.WIFI_PASSWORD)
+    started = time.ticks_ms()
+    while not wlan.isconnected():
+        if time.ticks_diff(time.ticks_ms(), started) > config.CONNECT_TIMEOUT_SECONDS * 1000:
+            wlan.disconnect()
+            raise RuntimeError('Wi-Fi connection timeout')
+        await asyncio.sleep_ms(100)
     print('Mo trinh duyet: http://' + wlan.ifconfig()[0])
     return wlan
 

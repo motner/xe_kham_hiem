@@ -229,7 +229,8 @@ class ScannerTests(unittest.TestCase):
         s = self.make()
         starts, was = [], False
         t = 0.0
-        for _ in range(int(11 / .05)):
+        period = config.SCAN_PERIOD_MS / 1000
+        for _ in range(int((3 * period + 4.5) / .05)):
             s.update(.05)
             t += .05
             if s.sweeping and not was:
@@ -237,14 +238,35 @@ class ScannerTests(unittest.TestCase):
             was = s.sweeping
         self.assertEqual(s.sweep_id, 3)
         self.assertEqual(len(starts), 3)
-        self.assertAlmostEqual(starts[1] - starts[0], 3, delta=.1)
+        self.assertAlmostEqual(starts[1] - starts[0], period, delta=.1)
+        self.assertLess(starts[0] + 3.5, starts[1])  # luot quet xong truoc luot sau
         self.assertEqual(self.angles[-1], 0)
 
     def test_measures_only_after_settling(self):
         s = self.make()
-        for _ in range(int(5 / .05)):
+        for _ in range(int((config.SCAN_PERIOD_MS / 1000 + 2) / .05)):
             s.update(.05)
-        self.assertEqual([a for a in self.pinged if a != 0][:2], [-60, -30])
+        n = config.SCAN_SAMPLES
+        a0, a1 = config.SCAN_ANGLES[:2]
+        self.assertEqual([a for a in self.pinged if a != 0][:2 * n], [a0] * n + [a1] * n)
+
+    def test_median_rejects_stray_echo(self):
+        values = iter([100, 23, 101] * 40)
+        s = self.make(distance=lambda: next(values), SCAN_ANGLES=(0,), SCANNER_OFFSET_M=0, SCAN_PERIOD_MS=50)
+        pose = types.SimpleNamespace(x=0.0, y=0.0, th=0.0)
+        for _ in range(int(1 / .05)):
+            s.update(.05, pose)
+        self.assertTrue(s.points)
+        for _, x, y, *_sensor in s.points:
+            self.assertAlmostEqual(y, 1.0, delta=.011)
+
+    def test_mostly_no_echo_gives_no_point(self):
+        values = iter([None, 80, None] * 40)
+        s = self.make(distance=lambda: next(values), SCAN_ANGLES=(0,), SCAN_PERIOD_MS=50)
+        pose = types.SimpleNamespace(x=0.0, y=0.0, th=0.0)
+        for _ in range(int(1 / .05)):
+            s.update(.05, pose)
+        self.assertEqual(s.points, [])
 
     def test_pings_are_spaced_for_sensor(self):
         s = self.make()
@@ -265,14 +287,24 @@ class ScannerTests(unittest.TestCase):
             s.update(.05)
         self.assertIsNone(s.front_cm)
         self.assertFalse(s.seen_echo)
-        self.assertEqual(s.points, [])
+        self.assertEqual(s.points, [])   # khong co tu the xe: khong gui diem
+
+    def test_silence_sends_free_ray_not_obstacle(self):
+        s = self.make(distance=None, SCAN_ANGLES=(0,), SCANNER_OFFSET_M=0, SCAN_PERIOD_MS=50)
+        pose = types.SimpleNamespace(x=0.0, y=0.0, th=0.0)
+        for _ in range(int(1 / .05)):
+            s.update(.05, pose)
+        self.assertTrue(s.points)
+        for _, x, y, _sx, _sy, hit in s.points:
+            self.assertEqual(hit, 0)                       # tia trong, khong phai vat can
+            self.assertAlmostEqual(y, config.SCAN_MAX_CM / 100, delta=.011)
 
     def test_points_use_pose_and_angle(self):
         s = self.make(distance=100, SCAN_ANGLES=(90,), SCANNER_OFFSET_M=0, SCAN_PERIOD_MS=50)
         pose = types.SimpleNamespace(x=1.0, y=2.0, th=0.0)
         for _ in range(int(.5 / .05)):
             s.update(.05, pose)
-        self.assertEqual(s.points[0][1:], (2.0, 2.0))
+        self.assertEqual(s.points[0][1:], (2.0, 2.0, 1.0, 2.0, 1))  # diem, vi tri cam bien, co tieng vong
 
     def test_points_buffer_is_bounded(self):
         s = self.make()
@@ -306,9 +338,10 @@ class ScannerHardwareTests(unittest.TestCase):
             s = make_scanner(config)
             self.assertAlmostEqual(duties[-1], 1500 * 65535 / 20000, delta=1)
             s.set_angle(60)
-            self.assertAlmostEqual(duties[-1], (1500 + 60 * config.SERVO_US_PER_DEG) * 65535 / 20000, delta=1)
-            s.set_angle(180)
-            self.assertAlmostEqual(duties[-1], 2500 * 65535 / 20000, delta=1)
+            sign = -1 if config.SERVO_INVERTED else 1   # servo lap nguoc: goc duong (phai) = xung nho hon
+            self.assertAlmostEqual(duties[-1], (config.SERVO_CENTER_US + sign * 60 * config.SERVO_US_PER_DEG) * 65535 / 20000, delta=1)
+            s.set_angle(180)   # vuot gioi han: kep o 500..2500 us
+            self.assertAlmostEqual(duties[-1], (500 if sign < 0 else 2500) * 65535 / 20000, delta=1)
             self.assertAlmostEqual(s.ping(), 10, places=3)
             pulse['us'] = -1
             self.assertIsNone(s.ping())
@@ -332,11 +365,70 @@ class MapTests(unittest.TestCase):
         self.assertGreater(len(sim.robot.odometry.trail), 3)
         self.assertGreater(sim.scanner.point_seq, 0)
 
-    def test_return_and_avoid_are_gone(self):
+    def run_return(self, sim, points, seconds=60):
+        sim.robot.start_return(points)
+        for _ in range(int(seconds / sim.DT)):
+            sim.tick()
+            if not sim.robot.nav:
+                break
+        return sim.robot.nav_info
+
+    def test_returns_home_after_drive_and_turn(self):
         sim = Sim()
-        self.assertFalse(hasattr(sim.robot, 'start_return'))
-        self.assertFalse(hasattr(sim.robot, 'navigator'))
-        self.assertNotIn('nav', sim.robot.status())
+        sim.drive(1, 0, 3)
+        sim.drive(0.6, 0.5, 1.5)
+        sim.drive(1, 0, 2)
+        sim.park()
+        start = math.hypot(sim.world.x, sim.world.y)
+        self.assertGreater(start, .8)
+        info = self.run_return(sim, [[0, 0]])
+        self.assertEqual(info['state'], 'return_done')
+        self.assertLess(math.hypot(sim.world.x, sim.world.y), .12)
+        self.assertTrue(sim.scanner.sweep_enabled)
+
+    def test_follows_waypoints_around_obstacle(self):
+        sim = Sim()
+        sim.drive(1, 0, 4)
+        sim.park()
+        # Vat can chan duong thang ve goc: di vong qua (0,5; y) nhu A* tren web da tinh.
+        y = sim.world.y
+        sim.world.add_obstacle(-.3, y / 2 - .1, .3, y / 2 + .1)
+        info = self.run_return(sim, [[.55, y * .7], [.55, y * .3], [0, 0]])
+        self.assertEqual(info['state'], 'return_done')
+        self.assertGreater(sim.world.min_clear, .05)
+
+    def test_return_stops_when_blocked(self):
+        sim = Sim()
+        sim.drive(1, 0, 4)
+        sim.park()
+        y = sim.world.y
+        sim.world.add_obstacle(-.4, y / 2 - .1, .4, y / 2 + .1)
+        info = self.run_return(sim, [[0, 0]])
+        self.assertEqual(info['state'], 'return_blocked')
+        self.assertGreater(sim.world.min_clear, .05)
+        self.assertEqual(sim.robot.left, 0)
+
+    def test_joystick_takes_over_return(self):
+        sim = Sim()
+        sim.drive(1, 0, 2)
+        sim.park()
+        sim.robot.start_return([[0, 0]])
+        sim.tick(5)
+        with self.assertRaisesRegex(ValueError, 'returning'):
+            sim.robot.command('x', 1, 1, 0, 100)
+        session = sim.robot.arm()
+        self.assertIsNone(sim.robot.nav)
+        self.assertEqual(sim.robot.nav_info['state'], 'return_cancelled')
+        self.assertTrue(session)
+
+    def test_return_rejects_bad_waypoints(self):
+        sim = Sim()
+        for bad in (None, [], [[0]], [[0, float('nan')]], [[0, 99]], [[0, 0]] * 41):
+            with self.assertRaisesRegex(ValueError, 'invalid_waypoints'):
+                sim.robot.start_return(bad)
+        sim.session = sim.robot.arm()
+        with self.assertRaisesRegex(ValueError, 'controller_busy'):
+            sim.robot.start_return([[0, 0]])
 
     def test_status_is_json_ready_and_small(self):
         import json

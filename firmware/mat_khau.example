@@ -1,0 +1,5 @@
+# Chep file nay thanh firmware/mat_khau.py roi dien thong tin that (mat_khau.py khong len git).
+WIFI_SSID = "ten-wifi"
+WIFI_PASSWORD = "mat-khau-wifi"
+LOGIN_USERNAME = "admin"
+LOGIN_PASSWORD = "doi-mat-khau-nay"

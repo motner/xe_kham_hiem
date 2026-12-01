@@ -1,4 +1,3 @@
-"""Diem vao MicroPython: luu file nay o /main.py de tu chay khi cap nguon."""
 import asyncio
 import gc
 import time
@@ -40,7 +39,15 @@ def build_robot():
         if getattr(config, 'SCANNER_ENABLED', False):
             from scanner import make_scanner
             scanner = make_scanner(config)
-        return Robot(wheels, config, scanner=scanner)
+        gyro = None
+        if getattr(config, 'IMU_ENABLED', False):
+            try:
+                from imu import make_gyro
+                gyro = make_gyro(config)
+            except Exception as error:
+                # Khong co IMU van chay duoc: ban do quay ve tinh goc bang encoder.
+                print('IMU loi, dung encoder cho goc:', error)
+        return Robot(wheels, config, scanner=scanner, gyro=gyro)
     except Exception:
         for wheel in wheels:
             try:

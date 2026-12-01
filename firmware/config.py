@@ -1,23 +1,18 @@
-# "AP": phat Wi-Fi rieng. "STA": ket noi Wi-Fi nha ban.
-WIFI_MODE = "AP"
-
-AP_SSID = "CR7-GOAT"
-AP_PASSWORD = "12345678"  # It nhat 8 ky tu.
-AP_CHANNEL = 11  # Kenh 2.4 GHz; chon trong 1..11 theo muc nhieu tai noi dung xe.
-
-WIFI_SSID = ""
-WIFI_PASSWORD = ""
+# Xe ket noi vao Wi-Fi phong (iPhone va may tinh cung mang nay).
+# Ten/mat khau Wi-Fi va tai khoan dang nhap nam trong mat_khau.py (KHONG dua len git).
+# Lan dau: chep firmware/mat_khau.example thanh firmware/mat_khau.py roi dien vao.
+try:
+    from mat_khau import WIFI_SSID, WIFI_PASSWORD, LOGIN_USERNAME, LOGIN_PASSWORD
+except ImportError:
+    WIFI_SSID = WIFI_PASSWORD = LOGIN_USERNAME = LOGIN_PASSWORD = ""
 CONNECT_TIMEOUT_SECONDS = 20
 
 # Chi bat sau khi dien va kiem tra het thong so phan cung ben duoi.
 HARDWARE_ENABLED = True  # Da sua I/O/RAM; bat GPIO de thu xe ke cao.
 DRIVER_TYPE = "IN1_IN2_PWM"  # Moi motor can 2 chan chieu + 1 PWM rieng.
-# Tai khoan dang nhap trang dieu khien; chi luu tren ESP32.
-LOGIN_USERNAME = "admin"
-LOGIN_PASSWORD = "24122006"
 PWM_FREQUENCY = 1000
 MAX_RPM = 120
-MIN_WHEEL_RPM = 40  # Lenh joystick thap hon thi banh dung han; do tren xe ke banh: duoi muc nay banh giat.
+MIN_WHEEL_RPM = 80  # Lenh joystick thap hon thi banh dung han. Do 8/11 (ke banh, ha duty dan): toc do on dinh thap nhat sau trai lui ~65, truoc phai tien ~55 RPM.
 MAX_DUTY = 1.0  # Toi da 100% duty PWM cho ca 4 banh.
 CONTROL_PERIOD_MS = 50
 MAX_LOOP_GAP_MS = 250
@@ -63,18 +58,49 @@ ULTRASONIC_ECHO_PIN = 18  # HC-SR04 ra 5 V: PHAI chia ap xuong 3,3 V truoc khi v
 
 # Quet vat can. Goc duong la ben phai xe, 0 la thang phia truoc.
 SCANNER_ENABLED = True
-SCAN_PERIOD_MS = 3000
-SCAN_ANGLES = (-60, -30, 0, 30, 60)
-SCAN_SETTLE_MS = 200       # Cho servo toi goc moi truoc khi do.
+SCAN_PERIOD_MS = 5000      # Quet 13 goc mat ~3,5 s; con lai ~1,5 s nhin thang canh vat can.
+# Quet day moi 10 do: diem tuong gan nhau hon (~17 cm o 1 m), noi thanh duong lien tren ban do.
+SCAN_ANGLES = (-60, -50, -40, -30, -20, -10, 0, 10, 20, 30, 40, 50, 60)
+SCAN_SETTLE_MS = 60        # Cho co dinh sau khi servo toi goc (chong rung) ...
+SERVO_MS_PER_DEG = 2.0     # ... cong them thoi gian quay: SG90 ~0,1 s/60 do, de du 2 ms/do.
 GUARD_PERIOD_MS = 100      # Giua cac lan quet: do thang phia truoc.
 SCAN_MAX_CM = 150
+SCAN_SAMPLES = 3           # Moi diem = trung vi 3 lan do (cach nhau 50 ms) de loc nhieu HC-SR04.
 SCANNER_OFFSET_M = 0.08    # Do lai: khoang cach tu tam xe toi cam bien.
 SERVO_CENTER_US = 1500     # Chinh neu cam bien chua nhin thang khi o goc 0.
 SERVO_US_PER_DEG = 10.5
-SERVO_INVERTED = False     # Dat True neu goc duong lam servo quay sang trai.
+SERVO_INVERTED = True      # Da kiem tra 1/12: goc duong lam servo quay trai nen dao chieu.
+
+# IMU GY-521 (MPU6050/6500) tren I2C: gyro Z do huong xe cho ban do va giu huong khi di thang.
+# Xe phai DUNG YEN khoang 1 giay luc khoi dong de do do lech gyro.
+IMU_ENABLED = True
+IMU_SDA_PIN = 5
+IMU_SCL_PIN = 15
+IMU_ADDRESS = 0x68
+IMU_Z_SIGN = 1             # Chip nam ngua (Z huong len). Lap up thi doi thanh -1.
+IMU_CALIBRATION_SAMPLES = 200
+# Giu huong: joystick lech ngang <= nguong nay coi nhu di thang, gyro tu bu cho xe khoi lech.
+HEADING_HOLD_MAX_STEERING = 0.12
+HEADING_KP_RPM_PER_RAD = 150      # Lech 0,1 rad (~6 do) -> chenh 15 RPM giua hai ben.
+HEADING_KD_RPM_PER_RAD_S = 20     # Giam vot khi dang quay ve huong.
+HEADING_MAX_CORRECTION_RPM = 30
+
+# Tu quay ve diem xuat phat: trang web tim duong ngan nhat (A*) tren ban do vat can,
+# xe xoay tai cho cho dung huong roi di thang tung doan. Dung neu vat can gan hon RETURN_STOP_CM.
+RETURN_RPM = 100
+RETURN_TURN_RPM = 90
+RETURN_KP_RPM_PER_RAD = 120
+RETURN_ARRIVE_M = 0.08
+RETURN_TURN_DONE_DEG = 8
+RETURN_TURN_AGAIN_DEG = 35
+RETURN_TURN_LEAD_S = 0.12    # Cat xoay som bang (toc do xoay x thoi gian nay) de bu da.
+RETURN_TURN_BURST_S = 0.1    # Lech < 30 do: moi nhip xoay toi da chung nay giay.
+RETURN_STOP_CM = 25
+RETURN_TIMEOUT_S = 180
+RETURN_MAX_WAYPOINTS = 40
 
 # Vi tri tren ban do: can hieu chinh tren san bang tools/calibrate_track.py.
-TRACK_WIDTH_M = 0.20       # Tam: tam-tam banh ~0,132 m x 1,5 do truot khi xoay. Chua hieu chuan tren san.
+TRACK_WIDTH_M = 0.126      # 8/11: tam-tam banh trai-phai do bang thuoc (nguoi dung yeu cau). Chua hieu chuan truot khi xoay.
 WIFI_DISABLE_POWER_SAVE = True  # Can chu y IRQ GPIO36/39 tren ESP32 classic.
 
 # Thu tu cau hinh/test theo ket qua tren xe: truoc trai, sau phai, sau trai, truoc phai.
@@ -94,7 +120,7 @@ WIFI_DISABLE_POWER_SAVE = True  # Can chu y IRQ GPIO36/39 tren ESP32 classic.
 WHEELS = [
     {"name": "front_left", "motor_channel": "upper_a",
      "encoder_a": 39, "motor_inverted": True,
-     "counts_per_rev": 20, "diameter_mm": 65, "pid": (0.0022, 0.005, 0.0)},
+     "counts_per_rev": 20, "diameter_mm": 65, "pid": (0.0015, 0.00306, 0.0)},  # 8/11 toi: it vot hon (0.0022, 0.005)
     {"name": "rear_right", "motor_channel": "lower_a",
      "encoder_a": 34, "motor_inverted": False,
      "counts_per_rev": 20, "diameter_mm": 65, "pid": (0.002, 0.005, 0.0)},
@@ -128,12 +154,21 @@ def validate_hardware():
             and 0 < STALL_MIN_DUTY <= MAX_DUTY and STALL_RETRY_MS > 0 and STALL_MAX_RETRIES >= 0 and ENCODER_FILTER_TAU >= 0 and PWM_FREQUENCY > 0):
         raise ValueError("Thong so dieu khien khong hop le")
     if not (0.05 <= TRACK_WIDTH_M <= 1 and SCAN_PERIOD_MS > 0 and SCAN_SETTLE_MS > 0 and SCAN_ANGLES
-            and all(-90 <= a <= 90 for a in SCAN_ANGLES) and GUARD_PERIOD_MS > 0 and 0 < SCAN_MAX_CM <= 400):
+            and all(-90 <= a <= 90 for a in SCAN_ANGLES) and GUARD_PERIOD_MS > 0 and 0 < SCAN_MAX_CM <= 400
+            and 1 <= globals().get('SCAN_SAMPLES', 3) <= 7):
         raise ValueError("Thong so quet/ban do khong hop le")
     expected = ('front_left', 'rear_right', 'rear_left', 'front_right')
     if len(WHEELS) != 4 or tuple(w['name'] for w in WHEELS) != expected:
         raise ValueError("WHEELS can dung thu tu test FL, RR, RL, FR")
     pins = {SERVO_PIN, ULTRASONIC_TRIGGER_PIN, ULTRASONIC_ECHO_PIN}
+    if globals().get('IMU_ENABLED'):
+        if IMU_SDA_PIN == IMU_SCL_PIN or IMU_SDA_PIN in pins or IMU_SCL_PIN in pins:
+            raise ValueError("IMU_SDA_PIN / IMU_SCL_PIN trung chan khac")
+        if not (0 <= HEADING_HOLD_MAX_STEERING < 1 and HEADING_KP_RPM_PER_RAD >= 0
+                and HEADING_KD_RPM_PER_RAD_S >= 0 and HEADING_MAX_CORRECTION_RPM >= 0
+                and IMU_Z_SIGN in (1, -1) and IMU_CALIBRATION_SAMPLES > 0):
+            raise ValueError("Thong so IMU / giu huong khong hop le")
+        pins |= {IMU_SDA_PIN, IMU_SCL_PIN}
     channels = set()
     # Danh sach GPIO ESP32 classic co the output, loai chan flash 6..11.
     output_pins = {0, 1, 2, 3, 4, 5, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 25, 26, 27, 32, 33}

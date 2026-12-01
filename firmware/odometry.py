@@ -1,7 +1,8 @@
-"""Vi tri xe tu encoder va duong da di.
+"""Vi tri xe tu encoder (quang duong) va gyro (goc quay) neu co.
 
 Toa do (met): goc 0 la huong xe luc dat lai, goc duong la quay phai.
-Sai so cong don khi banh truot: day la uoc luong, khong phai vi tri that.
+Khong co gyro thi goc tinh tu chenh lech encoder trai/phai: sai nhieu khi xe 4 banh
+truot ngang luc re. Day van la uoc luong, khong phai vi tri that.
 """
 import math
 
@@ -32,10 +33,14 @@ class Odometry:
         self.trail = []
         self.trail_x = self.trail_y = 0.0
 
-    def update(self, left_m, right_m):
-        """left_m, right_m: quang duong moi ben vua di (co dau)."""
+    def update(self, left_m, right_m, dth=None):
+        """left_m, right_m: quang duong moi ben vua di (co dau).
+
+        dth: goc vua quay (rad, duong = quay phai) do gyro; None thi tinh tu encoder.
+        """
         d = (left_m + right_m) / 2
-        dth = (left_m - right_m) / self.track_m
+        if dth is None:
+            dth = (left_m - right_m) / self.track_m
         mid = self.th + dth / 2
         self.x += d * math.sin(mid)
         self.y += d * math.cos(mid)

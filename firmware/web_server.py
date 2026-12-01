@@ -177,7 +177,7 @@ class WebServer:
             return 200, 'application/json', json.dumps({
                 'message': 'ESP32 online', 'boot': self.boot_info.snapshot()}).encode()
         if path not in (b'/api/login', b'/api/logout', b'/api/arm', b'/api/control', b'/api/stop',
-                        b'/api/map_reset'):
+                        b'/api/map_reset', b'/api/return', b'/api/return_cancel'):
             raise HTTPError(404, 'not_found')
         if method != b'POST':
             raise HTTPError(405, 'use_post')
@@ -200,6 +200,14 @@ class WebServer:
                 result = {'session': self.robot.arm()}
                 self.control_owner = token
                 self.control_session = result['session']
+            elif path == b'/api/return':
+                self.robot.start_return(data.get('waypoints'))
+                result = {'ok': True}
+            elif path == b'/api/return_cancel':
+                # Ai dang nhap cung dung duoc xe dang tu chay (an toan).
+                if self.robot.nav:
+                    self.robot.stop('return_cancelled')
+                result = {'ok': True}
             elif path == b'/api/map_reset':
                 self.robot.reset_map()
                 result = {'ok': True}

@@ -19,12 +19,12 @@ class Element {
 const els={};for(const m of html.matchAll(/id="([^"]+)"/g))els[m[1]]=new Element(m[1]);
 for(let i=0;i<4;i++)for(const kind of ['rpm','pulses','bar'])els['wheel-'+kind+'-'+i]=new Element();
 const presets=[];
-for(const id of ['diameter','ppr'])els[id].tagName='INPUT';els.mode.tagName='SELECT';
-const doc=new Element(),win=new Element();doc.getElementById=id=>{assert(els[id],id);return els[id]};doc.createElement=()=>new Element();doc.querySelectorAll=sel=>sel==='#diameter,#ppr,#reset'?['diameter','ppr','reset'].map(i=>els[i]):[];
-let now=0,fetches=0;
+els.mode.tagName='SELECT';
+const doc=new Element(),win=new Element();doc.getElementById=id=>{assert(els[id],id);return els[id]};doc.createElement=()=>new Element();doc.querySelectorAll=()=>[];
+let now=0,fetches=0;const fetchUrls=[];
 const savedLogin=new Map();
 const sessionStorage={getItem:key=>savedLogin.get(key)||null,setItem:(key,value)=>savedLogin.set(key,value),removeItem:key=>savedLogin.delete(key)};
-const ctx={document:doc,window:win,location:{protocol:'file:'},performance:{now:()=>now},Date,console,URL,AbortController,sessionStorage,setInterval(){},setTimeout(){return 1},clearTimeout(){},fetch:async()=>{fetches++;return{ok:true,json:async()=>({device:'esp32-web',motor_ready:false,encoder_ready:false})}}};vm.createContext(ctx);vm.runInContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],ctx);
+const ctx={document:doc,window:win,location:{protocol:'file:'},performance:{now:()=>now},Date,console,URL,AbortController,sessionStorage,setInterval(){},setTimeout(){return 1},clearTimeout(){},fetch:async(url)=>{fetches++;fetchUrls.push(String(url));return{ok:true,json:async()=>({device:'esp32-web',motor_ready:false,encoder_ready:false})}}};vm.createContext(ctx);vm.runInContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],ctx);
 const run=s=>vm.runInContext(s,ctx),joy=els.joystick;
 assert.equal(run('state.mode'),'demo');assert.equal(fetches,0);assert.equal(joy.attrs['aria-disabled'],'false');
 run('updateJoystick(.02,.02)');assert.equal(run('state.left'),0);assert.equal(els['joystick-power'].textContent,'0%');
@@ -35,7 +35,7 @@ joy.trigger('pointermove',{pointerId:1,clientX:156,clientY:84});assert(run('stat
 joy.trigger('pointermove',{pointerId:1,clientX:120,clientY:84});assert(run('state.left')>0&&run('state.left')<120);
 joy.trigger('pointermove',{pointerId:1,clientX:5000,clientY:120});assert.equal(run('state.left'),120);assert.equal(run('state.right'),-120);assert.equal(els['joystick-power'].textContent,'100%');
 for(let i=0;i<30;i++){now+=200;run('tick()')}
-assert(+els.rpm.textContent>70);assert(+els.distance.textContent>0);assert(run('state.pulses.every(p=>p>0)'));assert(els['chart-rpm'].attrs.d.startsWith('M'));
+assert(run('state.rpm.reduce((a,v)=>a+Math.abs(v),0)/4')>70);assert(run('state.distance')>0);assert(run('state.pulses.every(p=>p>0)'));assert(els['chart-rpm'].attrs.d.startsWith('M'));
 joy.trigger('pointerup',{pointerId:2});assert.equal(run('state.pointerId'),1);
 joy.trigger('pointerup',{pointerId:1});assert.equal(run('state.left'),0);assert.equal(run('state.right'),0);assert.equal(joy.capture,null);assert.equal(els['joystick-knob'].style.transform,'translate(0px,0px)');
 win.trigger('keydown',{key:'ArrowUp'});win.trigger('keydown',{key:'ArrowRight'});assert.equal(run('state.right'),0);assert(run('state.left')>0);
@@ -45,7 +45,7 @@ for(const ev of ['blur','pagehide']){run('updateJoystick(0,1)');win.trigger(ev);
 run('updateJoystick(0,1)');win.trigger('keydown',{code:'Space'});assert.equal(run('state.left'),0);
 run('updateJoystick(0,.55)');assert(Math.abs(run('state.left')-60)<.001);
 assert.equal(run('state.maxRpm'),120);
-els.mode.value='live';run('changeMode()');assert.equal(joy.attrs['aria-disabled'],'true');assert.equal(run('state.left'),0);joy.trigger('pointerdown',{pointerId:5,button:0,clientX:120,clientY:48});assert.equal(run('state.left'),0);assert.equal(els.rpm.textContent,'—');assert.equal(fetches,0);
+els.mode.value='live';run('changeMode()');assert.equal(joy.attrs['aria-disabled'],'true');assert.equal(run('state.left'),0);joy.trigger('pointerdown',{pointerId:5,button:0,clientX:120,clientY:48});assert.equal(run('state.left'),0);assert.equal(els['wheel-rpm-0'].textContent,'—');assert.equal(fetches,0);
 console.log('PASS: pointer drag, analog speed, deadzone, differential mixing, bounds, multi-touch, diagonal keys, release/cancel/blur/space stop, simulation chart and live lock.');
 assert.equal(els['login-screen'].hidden,false);assert.equal(els.dashboard.hidden,true);
 assert.equal(els['camera-start'].disabled,true);
@@ -65,7 +65,8 @@ els['camera-start'].trigger('click');
 assert.equal(els['camera-image'].src,els['camera-url'].value);
 assert.equal(els['camera-image'].hidden,false);
 assert.equal(run('state.session'),null);assert.equal(run('state.sequence'),beforeCameraSequence);
-assert.equal(fetches,beforeCameraFetches);
+// Chi do may YOLO tren may tinh (gui kem dia chi camera), khong goi API cua xe.
+assert.equal(fetches,beforeCameraFetches+1);assert(fetchUrls.at(-1).startsWith(run('YOLO_URL')+'/detections?source=http%3A%2F%2F192.168.4.2'));
 els['camera-image'].onload();assert.equal(els['camera-status'].textContent,'Đã nhận hình');
 els['camera-image'].onerror();assert.equal(els['camera-status'].textContent,'Không mở được camera');
 assert.equal(els['camera-image'].src,'');
@@ -101,7 +102,7 @@ run('clearLogin()');
   assert(!savedLogin.get('esp32-login').includes('test-password'));
   assert.equal(run('state.session'),null);assert.equal(requests.filter(r=>r.path==='/api/arm').length,0);
   assert.equal(requests.find(r=>r.path==='/api/status').headers.Authorization,'Bearer login-token');
-  await run('poll()');assert.equal(run('state.ready'),true);assert.equal(els.rpm.textContent,'61.5');assert.equal(joy.attrs['aria-disabled'],'false');
+  await run('poll()');assert.equal(run('state.ready'),true);assert.equal(els['wheel-rpm-0'].textContent,'60.0');assert.equal(joy.attrs['aria-disabled'],'false');
   // Real firmware returns FL, RR, RL, FR. Cards must use identity, not position.
   const originalWheels=status.wheels;
   status.wheels=[originalWheels[0],originalWheels[3],originalWheels[2],originalWheels[1]];
@@ -332,9 +333,30 @@ run('clearLogin()');
   run('map.track=.2;mapReset();mapStep(1,1)');near(run('map.y'),1);near(run('map.x'),0);near(run('map.len'),1);
   run('mapStep(.1*Math.PI/2,-.1*Math.PI/2)');near(run('map.th'),Math.PI/2);near(run('map.y'),1);near(run('map.len'),1);
   run('mapStep(1,1)');near(run('map.x'),1);near(run('map.y'),1);
-  assert.equal(run('mapScan(0,100)'),true);assert.equal(run('map.walls.size'),1);assert.deepEqual(run('[...map.walls.values()][0].map(v=>Math.round(v*1e6)/1e6)'),[2,1]);
-  run('mapScan(0,100.5)');assert.equal(run('map.walls.size'),1);
-  for(const bad of ['mapScan(0,1)','mapScan(0,151)','mapScan(NaN,50)','mapScan(0,Infinity)'])assert.equal(run(bad),false);assert.equal(run('map.walls.size'),1);
+  // Occupancy grid: 1 lan do chua thanh vat can (Temporal Filtering); thay lai thi xac nhan.
+  assert.equal(run('mapScan(0,100)'),true);assert.equal(run('grid.on.size'),0,'mot lan do chua la vat can');
+  assert(run('grid.L.get(GK(40,20))')>.8);
+  run('mapScan(0,100.5)');assert(run('grid.on.size')>0);assert.equal(run('mapProcess().clusters.length'),1);
+  assert(run('mapObstaclePoints()').every(([x,y])=>Math.abs(x-2)<.08&&Math.abs(y-1)<.1),'vat can dung cho');
+  assert(run('[...grid.L].some(([k,l])=>l<0&&GJ(k)===20&&GI(k)>21&&GI(k)<38)'),'doan song di qua la vung trong');
+  for(const bad of ['mapScan(0,1)','mapScan(0,151)','mapScan(NaN,50)','mapScan(0,Infinity)'])assert.equal(run(bad),false);
+  // Vat da dời di: song di xuyen qua nhieu lan thi vat can tu xoa.
+  for(let i=0;i<8;i++)run('mapScan(0,null)');assert.equal(run('grid.on.size'),0);assert.equal(run('mapProcess().clusters.length'),0);
+  // Loc nhieu: o le loi yeu bi bo, vat nho da thay nhieu lan duoc giu.
+  run('mapReset()');const setCell=(i,j,l)=>run(`grid.L.set(GK(${i},${j}),${l});grid.on.add(GK(${i},${j}));grid.version++`);
+  setCell(0,40,1.7);assert.equal(run('mapProcess().solid.size'),0,'diem nhieu don le');
+  setCell(0,40,3);assert.equal(run('mapProcess().solid.size'),1,'vat nho that');
+  // Closing lap khe 1 o tren duong manh; khe 15 cm noi bang cau; khe 30 cm de nguyen 2 cum.
+  run('mapReset()');for(const i of [0,1,3,4])setCell(i,40,1.7);
+  assert(run('mapProcess().solid.has(GK(2,40))'),'closing lap khe');assert.equal(run('mapProcess().clusters.length'),1);assert.equal(run('mapProcess().bridges.length'),0);
+  run('mapReset()');for(const i of [0,1,4,5])setCell(i,40,1.7);assert(run('mapProcess().solid.has(GK(3,40))'),'khe 10 cm van lap');
+  // Khe 15 cm (3 o): closing khong lap, tam cach 20 cm > 15 cm -> 2 cum; noi 20 cm -> 1 cum bang 1 cau.
+  run('mapReset()');for(const i of [0,1,5,6])setCell(i,40,1.7);
+  assert.equal(run('mapProcess().solid.has(GK(3,40))'),false,'khe rong khong lap');assert.equal(run('mapProcess().clusters.length'),2,'xa qua thi khong noi');
+  run('mapCfg.link=.2;grid.version++');assert.equal(run('mapProcess().clusters.length'),1);assert.equal(run('mapProcess().bridges.length'),1);run('mapCfg.link=.15;grid.version++');
+  // Do tre: dao dong nho quanh nguong khong lam bat/tat lien tuc.
+  run('mapReset()');run('gridAdd(GK(9,9),1.7)');assert(run('grid.on.has(GK(9,9))'));run('gridAdd(GK(9,9),-.4)');assert(run('grid.on.has(GK(9,9))'),'chua tat');
+  run('mapReset();map.track=.2;mapStep(1,1);mapStep(.1*Math.PI/2,-.1*Math.PI/2);mapStep(1,1)');
   run('mapReset();mapLive([0,0,0,0].map(()=>({signed_distance_m:1})))');near(run('map.y'),0);assert.deepEqual(run('map.last'),[1,1]);
   run('mapLive([0,0,0,0].map(()=>({signed_distance_m:1.5})))');near(run('map.y'),.5);
   run('mapLive([0,0,0,0].map(()=>({signed_distance_m:9})))');near(run('map.y'),.5);assert.deepEqual(run('map.last'),[9,9]);
@@ -350,16 +372,27 @@ run('clearLogin()');
   run('stop();mapReset();map.epoch=null;map.trailSeq=0;map.scanSeq=0');
   const fw=(extra)=>({pose:{x:1,y:2,th:.5,length_m:3,epoch:7},trail:[],scan:{sweep_id:2,seen_echo:true,front_cm:42.4,points:[]},...extra});
   run('globalThis.fwData=null');const setFw=d=>{ctx.fwData=d;run('mapLive([],fwData)')};
-  setFw(fw({trail:[[1,0,.1],[2,0,.2]],scan:{sweep_id:2,seen_echo:true,front_cm:42.4,points:[[1,1,1],[2,1.01,1.01]]}}));
-  near(run('map.x'),1);near(run('map.th'),.5);assert.equal(run('map.path.length'),3);assert.equal(run('map.walls.size'),1);assert.match(els['map-scan'].textContent,/42 cm/);
+  setFw(fw({trail:[[1,0,.1],[2,0,.2]],scan:{sweep_id:2,seen_echo:true,front_cm:42.4,points:[[1,1.5,2.5,1,2,1],[2,1.51,2.51,1,2,1],[3,1,3.5,1,2,0]]}}));
+  near(run('map.x'),1);near(run('map.th'),.5);assert.equal(run('map.path.length'),3);assert.equal(run('mapProcess().clusters.length'),1);assert.equal(run('map.beam.hit'),false);assert.match(els['map-scan'].textContent,/42 cm/);
   setFw(fw({trail:[[1,0,.1],[2,0,.2]]}));assert.equal(run('map.path.length'),3,'khong ve lai diem cu');
   setFw(fw({trail:[[3,0,.3]]}));assert.equal(run('map.path.length'),4);
   setFw(fw({trail:[[9,1,1]]}));assert.equal(run('map.path.at(-1)[2]'),1,'thieu diem thi ngat net');
   setFw(fw({trail:[[10,1,1.1]]}));assert.equal(run('map.path.at(-1)[2]'),undefined,'diem lien tiep van noi net');
-  setFw({...fw(),pose:{...fw().pose,epoch:8}});assert.equal(run('map.walls.size'),0,'firmware dat lai ban do');
+  setFw({...fw(),pose:{...fw().pose,epoch:8}});assert.equal(run('grid.on.size'),0,'firmware dat lai ban do');assert(run('[...grid.L.values()].every(l=>l<0)'));
   setFw(fw({scan:null,pose:{...fw().pose,epoch:8}}));assert.match(els['map-scan'].textContent,/Chưa bật/);
   setFw(fw({scan:{sweep_id:0,seen_echo:false,front_cm:null,points:[]},pose:{...fw().pose,epoch:8}}));assert.match(els['map-scan'].textContent,/Chưa nhận tín hiệu/);
   console.log('PASS: simulated obstacle placement and removal.');
   console.log('PASS: map odometry, heading, obstacle projection and filtering, live baseline protection, reset.');
   console.log('PASS: real API telemetry rendering, persistent login/logout flow, joystick commands, lease release without idle control traffic, immediate STOP during pending movement, dead-zone release, session invalidation, automatic control acquisition, STOP/release cancellation and fresh-gesture restart, network-failure stop, demo isolation.');
+  // Rac YOLO: khung giua anh, camera cao 12 cm cui 10 do -> cach tam xe ~0,73 m; xe quay phai 90 do -> rac o +x.
+  run("yolo.height=12;yolo.pitch=10;yolo.fov=63;mapReset()");
+  const g=run('yoloGround([.45,.4,.55,.5],9/16)');assert(Math.abs(g[0]-.73)<.01&&Math.abs(g[1])<1e-9);
+  assert.equal(run('yoloGround([.4,.1,.6,.3],9/16)'),null);
+  run("trashPose(0,0,0,Math.PI/2);for(let i=0;i<3;i++)map.seen.push({t:100+i,aspect:9/16,objects:[{cls:'lon',conf:.9,box:[.45,.4,.55,.5]}]});trashPose(1000,0,0,Math.PI/2)");
+  assert.equal(run('map.trash.length'),1);assert.equal(run('map.trash[0].n'),3);assert(Math.abs(run('map.trash[0].x')-.73)<.01);
+  // Dang xoay nhanh giua hai lan doc tu the: bo qua, khong cham sai cho.
+  run("map.seen.push({t:1500,aspect:9/16,objects:[{cls:'chai_nhua',conf:.9,box:[.45,.4,.55,.5]}]});trashPose(2000,0,0,0)");
+  assert.equal(run('map.trash.length'),1);
+  run('mapReset()');assert.equal(run('map.trash.length'),0);
+  console.log('PASS: YOLO ground projection, pose interpolation, merge/confirm, skip during fast turns, reset.');
 })().catch(error=>{console.error(error);process.exitCode=1});

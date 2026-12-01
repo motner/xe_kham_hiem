@@ -22,7 +22,11 @@ SOURCE_ONLY = ('config.py', 'main.py')
 class Board:
     def __init__(self, port):
         self.rx = b''
-        self.s = serial.Serial(port, 115200, timeout=0.2)
+        # Mo cong khong keo DTR/RTS: khong reset board, Ctrl-C ngat main.py dang chay.
+        self.s = serial.Serial()
+        self.s.port, self.s.baudrate, self.s.timeout = port, 115200, 0.2
+        self.s.dtr = self.s.rts = False
+        self.s.open()
         time.sleep(1)
         for _ in range(3):
             self.s.write(b'\x03')

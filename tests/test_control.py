@@ -399,8 +399,8 @@ class WebTests(unittest.IsolatedAsyncioTestCase):
     async def test_api_arm_control_stop_and_auth(self):
         _,_,body=self.post(b'/api/arm',{})
         session=json.loads(body)['session']
-        self.post(b'/api/control',{'session':session,'sequence':1,'throttle':.5,'steering':0,'max_rpm':80})
-        self.assertEqual(self.robot.left,40)
+        self.post(b'/api/control',{'session':session,'sequence':1,'throttle':1,'steering':0,'max_rpm':80})
+        self.assertEqual(self.robot.left,80)
         self.post(b'/api/stop',{'session':session});self.assertIsNone(self.robot.session)
         with self.assertRaises(HTTPError) as ctx:self.server.route(b'POST',b'/api/arm',{},b'{}')
         self.assertEqual(ctx.exception.status,401)
@@ -424,7 +424,7 @@ class WebTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_logout_stops_owner_and_revokes_token(self):
         session=json.loads(self.post(b'/api/arm',{})[2])['session']
-        self.post(b'/api/control',{'session':session,'sequence':1,'throttle':.5,'steering':0,'max_rpm':80})
+        self.post(b'/api/control',{'session':session,'sequence':1,'throttle':1,'steering':0,'max_rpm':80})
         self.robot.update(.05)
         self.assertTrue(any(w.motor.output for w in self.robot.wheels))
         self.post(b'/api/logout',{})
