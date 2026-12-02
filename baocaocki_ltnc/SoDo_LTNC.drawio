@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="tab1" name="Cau1_KienTruc_XuongCa">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1_title" parent="1" value="KIẾN TRÚC TỔNG THỂ LUỒNG XỬ LÝ THÔNG TIN XE TỰ HÀNH 4 BÁNH (MÔ HÌNH XƯƠNG CÁ)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#102A43;" vertex="1">
+          <mxGeometry x="150" y="20" width="1100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" value="1. THU NHẬN &amp;&#10;LỌC CẢM BIẾN&#10;(Low-Level)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E79;strokeColor=#0B2545;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1">
+          <mxGeometry x="80" y="380" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" value="2. ƯỚC LƯỢNG TRẠNG THÁI&#10;&amp; BẢN ĐỒ 2D&#10;(Odometry + Grid)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E79;strokeColor=#0B2545;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1">
+          <mxGeometry x="340" y="380" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" value="3. HOẠCH ĐỊNH &amp;&#10;ĐIỀU PHỐI&#10;(A* + Navigator + Robot)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E79;strokeColor=#0B2545;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1">
+          <mxGeometry x="620" y="380" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" value="4. ĐIỀU KHIỂN VÒNG KÍN&#10;&amp; AN TOÀN&#10;(PID + Heading Hold)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E79;strokeColor=#0B2545;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1">
+          <mxGeometry x="910" y="380" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="head" parent="1" value="CHUYỂN ĐỘNG XE&#10;TRÁNH VẬT CẢN &amp;&#10;TÌM ĐƯỜNG 2D" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B03A2E;strokeColor=#78281F;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" vertex="1">
+          <mxGeometry x="1160" y="365" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="es1" parent="1" style="edgeStyle=straight;html=1;strokeWidth=3;strokeColor=#1F4E79;endArrow=classic;" edge="1" source="s1" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2" parent="1" style="edgeStyle=straight;html=1;strokeWidth=3;strokeColor=#1F4E79;endArrow=classic;" edge="1" source="s2" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es3" parent="1" style="edgeStyle=straight;html=1;strokeWidth=3;strokeColor=#1F4E79;endArrow=classic;" edge="1" source="s3" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es4" parent="1" style="edgeStyle=straight;html=1;strokeWidth=3;strokeColor=#1F4E79;endArrow=classic;" edge="1" source="s4" target="head">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u1a" parent="1" value="4× Encoder quang (20 khe)&#10;IRQ cạnh lên, lọc &lt; 4 ms&#10;Lọc bậc 1 (τ = 0,10 s)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="40" y="100" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="u1b" parent="1" value="IMU GY-521 (I2C 400 kHz)&#10;Gyro Z (±500°/s), bias 200 mẫu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="40" y="200" width="210" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="u1c" parent="1" value="HC-SR04 + Servo SG90&#10;Quét 13 góc (-60°..+60°)&#10;Lọc trung vị 3 mẫu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="40" y="285" width="210" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="u2a" parent="1" value="Odometry 2D (x, y, θ)&#10;Quãng đường: Encoder&#10;Góc hướng: Gyro Z" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="325" y="120" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="u2b" parent="1" value="Bản đồ lưới 2D (Occupancy Grid)&#10;Chiếu điểm vật cản &amp; tia trống&#10;Phồng biên an toàn vật cản" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="325" y="230" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="u3a" parent="1" value="Tìm đường ngắn nhất A*&#10;Heuristic Euclid, 8 hướng&#10;Đơn giản hóa waypoints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="615" y="120" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="u3b" parent="1" value="Navigator (turn→settle→drive)&#10;Bám waypoints, bù đà xoay&#10;Dừng tránh vật cản &lt; 25 cm" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="615" y="230" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="u4a" parent="1" value="4× Bộ điều khiển PID tốc độ&#10;Đạo hàm đo, chống bão hòa I&#10;Ramp 100 RPM/s, Breakaway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#B03A2E;fontColor=#78281F;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="900" y="120" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="u4b" parent="1" value="2× Cầu H L298N + 4 Motor DC&#10;PWM 1 kHz (duty_u16)&#10;Chờ đảo chiều 400 ms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#B03A2E;fontColor=#78281F;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="900" y="230" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d1a" parent="1" value="Kiểm tra phần cứng khởi động&#10;config.validate_hardware()&#10;Tắt Wi-Fi PM_NONE (IRQ36/39)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="530" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d2a" parent="1" value="Web Server asyncio + HTTP API&#10;Socket non-blocking, JsonBuffer&#10;Điều khiển Joystick / Tự quay về" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="330" y="530" width="220" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d3a" parent="1" value="Giữ hướng thẳng (Heading Hold)&#10;PD-Gyro (Kp=150, Kd=20)&#10;Phối trộn vi sai [80..120 RPM]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="615" y="530" width="220" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="d4a" parent="1" value="An toàn &amp; Hiển thị (LED + Web)&#10;Timeout 1s, Stall retry 3 lần&#10;Brownout, LED Xanh/Đỏ (30 cm)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="900" y="530" width="220" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u1a_s1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u1a" target="s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u1b_s1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u1b" target="s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u1c_s1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u1c" target="s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d1a_s1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="d1a" target="s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u2a_s2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u2a" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u2b_s2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u2b" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d2a_s2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="d2a" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u3a_s3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u3a" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u3b_s3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u3b" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d3a_s3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="d3a" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u4a_s4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u4a" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u4b_s4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="u4b" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d4a_s4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="d4a" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="tab2" name="Cau2_XuLy_CapThap">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2_title" parent="1" value="LƯU ĐỒ CÁC THUẬT TOÁN LỚP XỬ LÝ THÔNG TIN CẤP THẤP (ESP32 MICROPYTHON)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#102A43;" vertex="1">
+          <mxGeometry x="150" y="20" width="1100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_1" parent="1" value="Ngắt cứng Encoder (IRQ_RISING)&#10;Loại xung nhiễu Δt &lt; 4000 µs&#10;Tăng travel_count (28-bit)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="90" width="260" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_2" parent="1" value="Lấy mẫu Encoder (100 ms)&#10;Khóa ngắt đọc ΔN → raw_rpm&#10;Lọc bậc 1: rpm += α(raw - rpm)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="200" width="260" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_3" parent="1" value="Kiểm tra đảo chiều (Wheel)&#10;Ngắt PWM, reset PID&#10;Chờ ≥ 400 ms &amp; RPM ≤ 5?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=1;" vertex="1">
+          <mxGeometry x="75" y="310" width="230" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_4" parent="1" value="Giới hạn gia tốc (100 RPM/s)&#10;PID(target, measured, dt)&#10;Đạo hàm đo + Chống bão hòa I" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="435" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_5" parent="1" value="Bù ma sát tĩnh (Breakaway)&#10;Đứng yên &gt; 300ms → đẩy ≥ 35%&#10;Phát hiện kẹt &gt; 1,5s (thử 3 lần)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_6" parent="1" value="Xuất Motor (motor.py)&#10;Tắt PWM trước đổi chiều&#10;Cập nhật IN1, IN2 &amp; duty_u16" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#B03A2E;fontColor=#78281F;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="665" width="260" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2_1_c2_2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="c2_1" target="c2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2_2_c2_3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="c2_2" target="c2_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2_3_c2_4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="c2_3" target="c2_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2_4_c2_5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="c2_4" target="c2_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2_5_c2_6" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="c2_5" target="c2_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_1" parent="1" value="Khởi tạo I2C0 (400 kHz, 0x68)&#10;Cấu hình LPF 10 Hz, ±500°/s&#10;Hiệu chuẩn bias 200 mẫu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="430" y="90" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_2" parent="1" value="Đọc thanh ghi GYRO_ZOUT_H&#10;Chuyển đổi số bù 2 → °/s&#10;Lỗi I2C 5 lần liên tiếp?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=1;" vertex="1">
+          <mxGeometry x="445" y="210" width="230" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_3" parent="1" value="Đặt cờ lỗi imu_read_error&#10;Dừng khẩn cấp toàn bộ xe" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#B03A2E;fontColor=#78281F;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="430" y="340" width="260" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_4" parent="1" value="Xe đứng yên ≥ 0,5 s?&#10;Có: bias += 0,02(dps - bias), ω=0&#10;Không: ω = -sign·rad(dps - bias)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="430" y="445" width="260" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_5" parent="1" value="Xuất vận tốc góc ω_z (rad/s)&#10;Cấp cho Odometry &amp; Heading Hold" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="430" y="570" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ei1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="i2_1" target="i2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei2" parent="1" value="Có lỗi" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="i2_2" target="i2_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei3" parent="1" value="Hợp lệ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="i2_2" target="i2_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="i2_4" target="i2_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_1" parent="1" value="Bộ lập lịch Scanner (scanner.py)&#10;Đến chu kỳ 5 s và bật quét?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=1;" vertex="1">
+          <mxGeometry x="815" y="90" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_2" parent="1" value="Quét 13 góc (-60°..+60°)&#10;Quay SG90 + chờ 60ms + 2ms/độ&#10;Đo 3 mẫu HC-SR04 (cách 50 ms)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="800" y="220" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_3" parent="1" value="Canh phía trước (góc 0°)&#10;Đo HC-SR04 mỗi 100 ms&#10;Lưu cửa sổ 3 mẫu gần nhất" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="1110" y="220" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_4" parent="1" value="Lọc trung vị robust_cm()&#10;Cần ≥ 2/3 mẫu hợp lệ, lệch ≤ 10cm&#10;Hoặc all_silent → tia trống 150cm" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="870" y="350" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_5" parent="1" value="Chiếu tọa độ bản đồ (x_obs, y_obs)&#10;&amp; Cập nhật front_cm" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="870" y="470" width="320" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_6" parent="1" value="Hiển thị LED &amp; Chẩn đoán nguồn&#10;LED Xanh (GPIO2) / Đỏ (GPIO12 &lt;30cm)&#10;boot_info đọc thanh ghi Brownout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="870" y="580" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_1" parent="1" value="Quét" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="s2_1" target="s2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_2" parent="1" value="Canh trước" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="s2_1" target="s2_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="s2_2" target="s2_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="s2_3" target="s2_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="s2_4" target="s2_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_6" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="s2_5" target="s2_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="tab3" name="Cau3_XuLy_CapCao">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t3_title" parent="1" value="LƯU ĐỒ CÁC THUẬT TOÁN LỚP XỬ LÝ THÔNG TIN CẤP CAO (ODOMETRY, A*, NAVIGATOR, ROBOT)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#102A43;" vertex="1">
+          <mxGeometry x="120" y="20" width="1160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="h3_1" parent="1" value="1. Ước lượng vị trí Odometry 2D&#10;d = (Δs_trái + Δs_phải)/2; Δθ = ω_z·Δt&#10;x += d·sin(θ+Δθ/2); y += d·cos(θ+Δθ/2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="95" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="h3_2" parent="1" value="2. Dựng bản đồ lưới 2D (OccupancyGrid)&#10;Đánh dấu ô vật cản từ điểm quét (hit=1)&#10;Xóa ô trống dọc tia Bresenham (hit=0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="220" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="h3_3" parent="1" value="3. Phồng biên vật cản (Obstacle Inflation)&#10;Mở rộng theo bán kính xe + biên an toàn&#10;Tránh va chạm khi bám quỹ đạo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="345" width="330" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3_4" parent="1" value="4. Tìm đường ngắn nhất A* (astar_planner.py)&#10;f(n) = g(n) + h(n) (Euclid, 8 hướng)&#10;Rút gọn điểm ngoặt (Line-of-Sight)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="465" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="h3_5" parent="1" value="Danh sách Waypoints [(x1,y1), ..., (0,0)]&#10;Gửi xuống Navigator qua /api/return" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="60" y="590" width="330" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eh_h3_1_h3_2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="h3_1" target="h3_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eh_h3_2_h3_3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="h3_2" target="h3_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eh_h3_3_h3_4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="h3_3" target="h3_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eh_h3_4_h3_5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="h3_4" target="h3_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n3_1" parent="1" value="5. Máy trạng thái Navigator (nav.py)&#10;Tính khoảng cách dist &amp; sai góc err&#10;Quá timeout 180s → return_timeout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="490" y="95" width="310" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n3_2" parent="1" value="dist ≤ 0,08 m?&#10;Tăng index waypoint&#10;Hết điểm → return_done" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=1;" vertex="1">
+          <mxGeometry x="520" y="215" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="n3_3" parent="1" value="Pha TURN: Xoay tại chỗ (±90 RPM)&#10;Cắt sớm theo bù đà (ω × 0,12 s)&#10;Góc nhỏ &lt; 30°: xoay nhịp ngắn 0,1 s" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="490" y="345" width="310" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n3_4" parent="1" value="Pha SETTLE: Dừng hẳn 0,3 s&#10;Chờ hết quán tính, đo lại sai góc&#10;|err| ≤ 12° → chuyển sang DRIVE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#B7950B;fontColor=#7D6608;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="490" y="465" width="310" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n3_5" parent="1" value="Pha DRIVE: Đi thẳng + P-góc (Kp=120)&#10;Giảm tốc khi dist &lt; 0,25 m&#10;Vật cản &lt; 25 cm → return_blocked" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="490" y="585" width="310" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="en1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="h3_5" target="n3_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="n3_1" target="n3_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en3" parent="1" value="Chưa tới" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="n3_2" target="n3_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en4" parent="1" value="Đủ góc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="n3_3" target="n3_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en5" parent="1" value="Đã ổn định" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="n3_4" target="n3_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_1" parent="1" value="6. Điều khiển thủ công (Web Joystick)&#10;HTTP API: /login → /arm → /control&#10;Kiểm tra session &amp; sequence tăng dần" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontColor=#4A148C;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="910" y="95" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_2" parent="1" value="Phối trộn vi sai (robot.py)&#10;L = throttle + steer; R = throttle - steer&#10;Cắt ngưỡng chết &lt; 80 RPM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="910" y="220" width="330" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_3" parent="1" value="7. Giữ hướng thẳng (Heading Hold)&#10;Khi |steer| ≤ 0,12: khóa θ_target&#10;corr = -(150·err + 20·ω_z) ∈ [-30; 30]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#154360;fontColor=#102A43;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="910" y="345" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_4" parent="1" value="8. Điều phối an toàn (Robot.update 20Hz)&#10;Timeout lệnh &gt; 1000ms → Dừng xe&#10;Trễ vòng lặp &gt; 250ms → control_loop_late" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#B03A2E;fontColor=#78281F;fontSize=11;fontStyle=0;" vertex="1">
+          <mxGeometry x="910" y="470" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_5" parent="1" value="Phân phối RPM đặt xuống 4 Wheel&#10;(Lớp xử lý thông tin cấp thấp)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E79;strokeColor=#0B2545;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1">
+          <mxGeometry x="910" y="595" width="330" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="er_r3_1_r3_2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="r3_1" target="r3_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_r3_2_r3_3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="r3_2" target="r3_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_r3_3_r3_4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="r3_3" target="r3_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_r3_4_r3_5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="r3_4" target="r3_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_nav" parent="1" value="Lệnh (L, R)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#334E68;endArrow=classic;" edge="1" source="n3_5" target="r3_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
