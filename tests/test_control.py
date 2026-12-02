@@ -107,11 +107,23 @@ class WheelTests(unittest.TestCase):
         w.set_target_rpm(50); w.update(.05); self.assertEqual(w.motor.output, 0)
 
 
+class FakeGyro:
+    """IMU gia: xe dung thang, khong loi."""
+    fault = None
+    rate = 0.0
+
+    def update(self, still):
+        return 0.0
+
+    def status(self):
+        return {'ok': True, 'fault': None}
+
+
 class RobotTests(unittest.TestCase):
     def setUp(self):
         self.now = 1000
         self.wheels = [make_wheel(name) for name in ('front_left','rear_left','rear_right','front_right')]
-        self.robot = Robot(self.wheels, config, clock=lambda: self.now)
+        self.robot = Robot(self.wheels, config, clock=lambda: self.now, gyro=FakeGyro())
         self.session = self.robot.arm()
     def command(self, seq=0, throttle=1, steering=0, maximum=100):
         self.robot.command(self.session, seq, throttle, steering, maximum)
@@ -369,11 +381,37 @@ class Writer:
     async def wait_closed(self):pass
 
 
+class ImuRequiredTests(unittest.TestCase):
+    """Huong xe chi lay tu gyro: thieu hoac hong IMU thi khong cho chay."""
+    def wheels(self):
+        return [make_wheel(name) for name in ('front_left','rear_left','rear_right','front_right')]
+
+    def test_missing_imu_locks_motors(self):
+        robot = Robot(self.wheels(), config)
+        self.assertEqual(robot.fault, 'imu_missing')
+        with self.assertRaises(ValueError):
+            robot.arm()
+        self.assertFalse(robot.status()['motor_ready'])
+
+    def test_imu_failure_while_driving_stops_car(self):
+        gyro = FakeGyro()
+        gyro.fault = None
+        robot = Robot(self.wheels(), config, gyro=gyro)
+        session = robot.arm()
+        robot.command(session, 1, 1, 0, 100)
+        gyro.fault = 'imu_read_error'
+        robot.update(.05)
+        self.assertEqual(robot.fault, 'imu_read_error')
+        self.assertEqual((robot.left, robot.right, robot.session), (0, 0, None))
+        with self.assertRaises(ValueError):
+            robot.arm()
+
+
 class WebTests(unittest.IsolatedAsyncioTestCase):
     def setUp(self):
         self.cfg=types.SimpleNamespace(LOGIN_USERNAME='admin',LOGIN_PASSWORD='test-password')
         self.now=1000
-        self.robot=Robot([make_wheel(str(i)) for i in range(4)],config,clock=lambda:self.now)
+        self.robot=Robot([make_wheel(str(i)) for i in range(4)],config,clock=lambda:self.now,gyro=FakeGyro())
         self.server=WebServer(self.robot,self.cfg,b'<html>dashboard</html>')
         self.headers={b'content-type':b'application/json'}
         result=self.post(b'/api/login',{'username':'admin','password':'test-password'})

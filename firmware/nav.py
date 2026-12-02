@@ -2,7 +2,7 @@
 
 Trang web giu ban do vat can day du va tim duong ngan nhat; firmware chi bam diem:
 xoay tai cho cho dung huong, dung han cho het da, roi di thang vua di vua sua huong.
-Goc lay tu Odometry (gyro neu co), quy uoc: goc duong = quay phai, x = sin, y = cos.
+Goc lay tu Odometry (gyro), quy uoc: goc duong = quay phai, x = sin, y = cos.
 """
 import math
 

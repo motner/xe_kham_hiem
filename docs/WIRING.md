@@ -92,7 +92,7 @@ không bị nhầm với thứ tự dây đi từ trái sang phải trên sơ đ
 
 Đã điền `motor_channel` và `encoder_a` vào từng bánh trong `config.py`.
 `motor_inverted=True` cho trước trái và trước phải, `False` cho hai bánh sau.
-Cấu hình dùng chung cho `test_motors.py` và chương trình PID. Ngày 28/10/2026,
+Cấu hình dùng cho chương trình PID. Ngày 28/10/2026,
 đã thử riêng cả bốn bánh qua USB với xe kê cao, PWM 100% trong 1 giây mỗi bánh;
 người dùng xác nhận từng lượt quay đúng bánh, đúng chiều tiến. Xung encoder
 đúng kênh lần lượt FL=147, RR=170, RL=146, FR=134 (gồm thời gian bánh trôi

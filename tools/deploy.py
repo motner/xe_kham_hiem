@@ -95,7 +95,6 @@ def main():
             for name in SOURCE_ONLY:
                 board.put(open(os.path.join(source_dir, name), 'rb').read(), '/' + name)
             board.put(open(os.path.join(source_dir, 'web', 'index.html'), 'rb').read(), '/web/index.html')
-            board.put(open(os.path.join(ROOT, 'tools', 'calibrate_track.py'), 'rb').read(), '/calibrate_track.py')
             board.s.write(b"import machine\nmachine.reset()\n\x04")
             time.sleep(0.3)
         finally:

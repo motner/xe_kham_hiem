@@ -441,7 +441,7 @@ function mapFromFirmware(data){
   mapClearAt(map.x,map.y);
   for(const [seq,x,y,sx,sy,hit=1] of data.scan?.points||[]){if(seq>map.scanSeq){map.scanSeq=seq;mapObserve(sx,sy,x,y,!!hit);}}
   map.dirty=true;
-  setMapStatus(data.imu?.ok?'Encoder + con quay':'Ước lượng từ encoder',true);
+  setMapStatus(data.imu?.ok?'Encoder + con quay':'Lỗi con quay (IMU)',true);
   updateReturnUi(data.nav);
   const scan=data.scan;
   $('map-scan').textContent=!scan?'Chưa bật HC-SR04 trong config.py.':!scan.seen_echo?'Chưa nhận tín hiệu HC-SR04: kiểm tra dây nếu đang có vật trong tầm 1,5 m.':(scan.front_cm===null?'Phía trước: trống trong tầm đo':'Phía trước: '+Math.round(scan.front_cm)+' cm')+' · đã quét '+scan.sweep_id+' lần';

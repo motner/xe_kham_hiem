@@ -10,8 +10,6 @@ runs/
 *.pt
 videos/
 
-# Mat khau Wi-Fi/dang nhap that (mau: firmware/mat_khau.example)
-firmware/mat_khau.py
 # Log train, file khoa cua LibreOffice
 *.log
 .~lock.*

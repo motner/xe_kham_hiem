@@ -9,8 +9,26 @@ gc.collect()
 GC_EVERY_CYCLES = 20  # 1 giay: don deu tay de heap Python khong no lan sang RAM cua Wi-Fi.
 
 
+def make_lights():
+    if not getattr(config, 'LED_ENABLED', False):
+        return None
+    try:
+        from led import make_lights as make
+        return make(config)
+    except Exception as error:
+        print('LED loi, chay khong den:', error)
+        return None
+
+
 def build_robot():
     config.validate_hardware()
+    lights = make_lights() if config.HARDWARE_ENABLED else None
+    robot = _build_robot()
+    robot.lights = lights
+    return robot
+
+
+def _build_robot():
     if not config.HARDWARE_ENABLED:
         print('HARDWARE_ENABLED=False: web hoat dong, khong khoi tao GPIO dong co.')
         return Robot([], config)
@@ -40,14 +58,16 @@ def build_robot():
             from scanner import make_scanner
             scanner = make_scanner(config)
         gyro = None
-        if getattr(config, 'IMU_ENABLED', False):
-            try:
-                from imu import make_gyro
-                gyro = make_gyro(config)
-            except Exception as error:
-                # Khong co IMU van chay duoc: ban do quay ve tinh goc bang encoder.
-                print('IMU loi, dung encoder cho goc:', error)
-        return Robot(wheels, config, scanner=scanner, gyro=gyro)
+        try:
+            from imu import make_gyro
+            gyro = make_gyro(config)
+        except Exception as error:
+            # Khong co IMU thi khong biet huong xe: van mo web de bao loi nhung khoa dong co.
+            print('Loi IMU, khoa dong co:', error)
+        robot = Robot(wheels, config, scanner=scanner, gyro=gyro)
+        if gyro is None:
+            robot.fault = 'imu_error'
+        return robot
     except Exception:
         for wheel in wheels:
             try:
@@ -84,6 +104,19 @@ async def control_loop(robot):
             deadline = time.ticks_add(now, period)
 
 
+async def light_loop(robot):
+    """Cap nhat 2 LED 20 lan/giay; LED loi thi bo LED chu khong dung xe."""
+    lights = robot.lights
+    while robot.lights:
+        try:
+            lights.update(robot)
+        except Exception as error:
+            print('LED loi, tat LED:', error)
+            robot.lights = None
+            break
+        await asyncio.sleep_ms(50)
+
+
 async def run(robot=None, resources=None):
     owns_robot = robot is None
     if owns_robot:
@@ -93,6 +126,9 @@ async def run(robot=None, resources=None):
         gc.collect()
         from wifi import connect_wifi
         wlan = await connect_wifi(config)
+        if robot.lights:
+            robot.lights.ready = True
+            asyncio.create_task(light_loop(robot))
         server = WebServer(robot, config, load_html())
         gc.collect()
         if resources is not None:

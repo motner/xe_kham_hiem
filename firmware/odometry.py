@@ -1,8 +1,8 @@
-"""Vi tri xe tu encoder (quang duong) va gyro (goc quay) neu co.
+"""Vi tri xe: quang duong tu encoder, goc quay tu gyro (IMU).
 
 Toa do (met): goc 0 la huong xe luc dat lai, goc duong la quay phai.
-Khong co gyro thi goc tinh tu chenh lech encoder trai/phai: sai nhieu khi xe 4 banh
-truot ngang luc re. Day van la uoc luong, khong phai vi tri that.
+Goc chi lay tu gyro vi xe 4 banh truot ngang khi re, chenh lech encoder trai/phai do sai goc.
+Day van la uoc luong, khong phai vi tri that.
 """
 import math
 
@@ -17,10 +17,7 @@ def distance(ax, ay, bx, by):
 
 
 class Odometry:
-    def __init__(self, track_m, trail_spacing_m=0.05, trail_size=16):
-        if track_m <= 0:
-            raise ValueError('track_m')
-        self.track_m = track_m
+    def __init__(self, trail_spacing_m=0.05, trail_size=16):
         self.trail_spacing_m = trail_spacing_m
         self.trail_size = trail_size
         self.epoch = 0
@@ -33,14 +30,10 @@ class Odometry:
         self.trail = []
         self.trail_x = self.trail_y = 0.0
 
-    def update(self, left_m, right_m, dth=None):
-        """left_m, right_m: quang duong moi ben vua di (co dau).
-
-        dth: goc vua quay (rad, duong = quay phai) do gyro; None thi tinh tu encoder.
-        """
+    def update(self, left_m, right_m, dth):
+        """left_m, right_m: quang duong moi ben vua di (co dau); dth: goc vua quay do gyro
+        (rad, duong = quay phai)."""
         d = (left_m + right_m) / 2
-        if dth is None:
-            dth = (left_m - right_m) / self.track_m
         mid = self.th + dth / 2
         self.x += d * math.sin(mid)
         self.y += d * math.cos(mid)

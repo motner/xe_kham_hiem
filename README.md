@@ -48,7 +48,7 @@ phần cứng nằm trong `tools/`; tài liệu nằm trong `docs/`.
 | `web_main.py` | Tên chạy cũ: gọi `main.main()`, không phải server độc lập nữa |
 | `web/index.html` | Joystick cảm ứng/chuột, biểu đồ, bộ đếm, trạng thái và đăng nhập |
 | `tests/` | Kiểm thử trên máy tính, không tải lên ESP32 |
-| `tools/` | `test_wifi.py` thử web không khởi tạo motor/encoder; `test_motors.py`, `test_front_right.py`, `test_rear_left.py`, `check_encoders.py` thử phần cứng thủ công |
+| `tools/` | `deploy.py` nạp firmware; `check_encoders.py` thử encoder; công cụ YOLO |
 | `docs/` | [Đấu dây](docs/WIRING.md) và [nhật ký bàn giao](docs/SESSION_LOG.md) |
 
 Luồng: joystick → API → Robot → RPM đặt mỗi Wheel → PID → PWM → motor.
@@ -282,25 +282,3 @@ hiệu năng thời gian thực, độ ổn định PID hay khả năng giữ h�
 Tài liệu: [MicroPython asyncio](https://docs.micropython.org/en/latest/library/asyncio.html),
 [Pin](https://docs.micropython.org/en/latest/library/machine.Pin.html),
 [PWM](https://docs.micropython.org/en/latest/library/machine.PWM.html).
-
-## Thử từng động cơ thật bằng Thonny
-
-`tools/test_motors.py` là bài thử PWM thủ công, độc lập với PID và
-`HARDWARE_ENABLED`. Không đặt file này thành `main.py`.
-
-1. Kê các bánh khỏi mặt đất, chuẩn bị ngắt nguồn động cơ.
-2. Dừng chương trình cũ bằng Ctrl+C. Nạp `tools/test_motors.py` cùng
-   `firmware/motor.py`, `firmware/encoder.py`, `firmware/config.py` vào `/`
-   trên ESP32; trên thiết bị các file có tên `test_motors.py`, `motor.py`,
-   `encoder.py`, `config.py`.
-3. F5 `test_motors.py`, nhập `TEST` vào Shell khi đã sẵn sàng.
-4. Nhập `1`, `2`, `3`, `4` theo thứ tự đã xác nhận: trước trái, sau phải, sau trái, trước phải.
-   Mỗi lệnh chỉ chạy một motor ở PWM 100% trong 1 giây, tự ngắt rồi chờ 1.5 giây.
-   Nhập số âm để thử chiều lùi; `q` hoặc Ctrl+C để kết thúc.
-5. Ghi lại bánh thực sự quay, chiều quay, số xung cả 4 encoder. Chỉ có xung đúng
-   kênh chưa chứng minh vị trí/chiều đúng; encoder một kênh không đo được chiều.
-
-Nếu motor chưa quay ở 100% PWM, không kết luận dây sai:
-kiểm tra nguồn, tải, jumper ENA/ENB và driver. Script tắt Wi-Fi khi thử encoder,
-không cung cấp điều khiển web đồng thời. Đây không phải kết quả thử thật: cần
-chạy trên bo mạch để có số đo.

@@ -53,7 +53,7 @@ class Gyro:
     def update(self, still):
         """Doc mot mau. still=True khi xe chac chan dung yen: cap nhat bias tu tu.
 
-        Tra ve rad/s hoac None neu doc loi (khi do Robot quay ve dung encoder).
+        Tra ve rad/s hoac None neu doc loi; loi 5 lan lien tiep thi dat fault (Robot dung xe).
         """
         try:
             dps = self._dps()

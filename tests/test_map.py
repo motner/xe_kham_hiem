@@ -81,10 +81,30 @@ class SimEncoder:
         pass
 
 
+SIM_TRACK_M = 0.126   # khoang cach banh trai-phai cua xe mo phong (chi dung cho vat ly mo phong)
+
+
+class SimGyro:
+    """IMU mo phong: do dung toc do quay that cua xe trong World."""
+    fault = None
+
+    def __init__(self, world):
+        self.world = world
+        self.rate = 0.0
+
+    def update(self, still):
+        self.rate = self.world.rate
+        return self.rate
+
+    def status(self):
+        return {'ok': True, 'fault': None}
+
+
 class World:
     def __init__(self, turn_slip=1.0, obstacles=()):
         self.x = self.y = self.th = 0.0
         self.turn_slip = turn_slip      # 0,9: xe that xoay it hon 10% so voi encoder tinh.
+        self.rate = 0.0                 # toc do quay that (rad/s, duong = quay phai) cho SimGyro
         self.segments = []
         for box in obstacles:
             self.add_box(*box)
@@ -151,7 +171,8 @@ class Sim:
             settings = {'pid': w['pid'], 'diameter_mm': w['diameter_mm']}
             wheels.append(Wheel(w['name'], motor, SimEncoder(motor), settings, config))
         self.scanner = Scanner(config, self.world.set_angle, self.world.ping) if scanner else None
-        self.robot = Robot(wheels, config, clock=lambda: self.now, scanner=self.scanner)
+        self.robot = Robot(wheels, config, clock=lambda: self.now, scanner=self.scanner,
+                           gyro=SimGyro(self.world))
         self.session = None
         self.seq = 0
 
@@ -166,7 +187,8 @@ class Sim:
             right = (self.motors['front_right'].omega + self.motors['rear_right'].omega) / 2 * k
             w = self.world
             d = (left + right) / 2
-            dth = (left - right) / config.TRACK_WIDTH_M * w.turn_slip
+            dth = (left - right) / SIM_TRACK_M * w.turn_slip
+            w.rate = dth / self.DT
             w.x += d * math.sin(w.th + dth / 2)
             w.y += d * math.cos(w.th + dth / 2)
             w.th = math.atan2(math.sin(w.th + dth), math.cos(w.th + dth))
@@ -194,21 +216,21 @@ def fake_cfg(**values):
 
 class OdometryTests(unittest.TestCase):
     def test_straight_and_turn(self):
-        odo = Odometry(.2)
+        odo = Odometry()
         for _ in range(10):
-            odo.update(.11, -0 + .11)
+            odo.update(.11, .11, 0)
         self.assertAlmostEqual(odo.y, 1.1)
         self.assertAlmostEqual(odo.x, 0)
         self.assertEqual(len(odo.trail), 10)
-        odo.update(.1 * math.pi / 2, -.1 * math.pi / 2)  # Xoay phai 90 do tai cho.
+        odo.update(.1 * math.pi / 2, -.1 * math.pi / 2, math.pi / 2)  # Xoay phai 90 do tai cho (gyro).
         self.assertAlmostEqual(odo.th, math.pi / 2)
         self.assertAlmostEqual(odo.y, 1.1)
-        odo.update(1, 1)
+        odo.update(1, 1, 0)
         self.assertAlmostEqual(odo.x, 1)
 
     def test_reset(self):
-        odo = Odometry(.2)
-        odo.update(1, 1)
+        odo = Odometry()
+        odo.update(1, 1, 0)
         epoch = odo.epoch
         odo.reset()
         self.assertEqual((odo.x, odo.y, odo.th, odo.trail), (0, 0, 0, []))

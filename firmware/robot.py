@@ -21,19 +21,23 @@ class Robot:
         self.wheels, self.cfg, self.clock = wheels, cfg, clock
         self.scanner = scanner
         self.gyro = gyro
+        self.lights = None        # Lights (led.py): 2 LED xanh/do
         self.hold_target = None   # huong can giu khi di thang (rad), None = khong giu
         self.hold_sign = True
         self.nav = None           # Navigator khi dang tu quay ve
         self.nav_info = None      # trang thai lan quay ve gan nhat (cho trang web)
         self.hold_correction = 0.0
         self.still_s = 0.0
-        self.odometry = Odometry(cfg.TRACK_WIDTH_M)
+        self.odometry = Odometry()
         self.ready = bool(wheels) and len(wheels) == 4
         self.session = None
         self.sequence = -1
         self.last_command = clock()
         self.fault = None
         self.reason = 'boot' if self.ready else 'hardware_disabled'
+        if self.ready and gyro is None:
+            # Huong xe chi lay tu gyro: khong co IMU thi khoa dong co, bao loi tren web.
+            self.fault = 'imu_missing'
         self.loop_ms = 0
         self.left = self.right = 0.0
 
@@ -215,12 +219,13 @@ class Robot:
             else:
                 right += moved
                 right_count += 1
-        dth = None
-        if self._gyro_ok() and rate is not None:
-            dth = rate * dt
+        if self.gyro is None:
+            return
+        # Doc loi le mot lan (rate None): dung toc do quay lan truoc.
+        dth = (rate if rate is not None else self.gyro.rate) * dt
         if left_count and right_count:
             self.odometry.update(left / left_count, right / right_count, dth)
-        elif dth is not None:
+        else:
             self.odometry.update(0.0, 0.0, dth)
 
     def stop(self, reason='stopped'):
@@ -274,6 +279,12 @@ class Robot:
                     self.stop(self.fault)
                     break
             rate = self._read_gyro(dt)
+            if self.gyro is not None and self.gyro.fault:
+                # IMU mat lien tuc: khong con biet huong xe -> dung han, bao loi.
+                self.fault = self.gyro.fault
+                print('Loi:', self.fault)
+                self.stop(self.fault)
+                return
             self._update_odometry(rate, dt)
             self._update_heading_hold(rate)
             if self.scanner:
@@ -313,6 +324,11 @@ class Robot:
         try:
             self.stop('shutdown')
         finally:
+            if self.lights:
+                try:
+                    self.lights.off()
+                except Exception as error:
+                    print('Cleanup:', error)
             if self.scanner:
                 try:
                     self.scanner.close()
