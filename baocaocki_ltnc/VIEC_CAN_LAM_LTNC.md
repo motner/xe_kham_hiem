@@ -11,15 +11,15 @@ File này tổng hợp toàn bộ những việc **bạn cần kiểm tra và ho
 
 ### Checklist cần làm trước khi gửi:
 - [ ] **1. Điền thông tin cá nhân/nhóm** trong `BaoCao_GiuaKy_LTNC.docx`:
-  - Trang bìa: thay `<Họ và tên sinh viên / Nhóm thực hiện>`, `<Mã sinh viên — Lớp>`, `<Ghi đúng tên ngành đào tạo>`.
-  - Trang Lời cam đoan: điền ngày tháng và thay `<Họ và tên sinh viên>`.
+  - Trang bìa: thay `<Họ và tên sinh viên 1>`, `<Mã sinh viên 1>`, `<Họ và tên sinh viên 2>`, `<Mã sinh viên 2>`, `<Mã lớp>`, `<Ghi đúng tên ngành đào tạo>`.
+  - Trang Lời cam đoan: điền ngày tháng và tên 2 sinh viên.
 - [ ] **2. Cập nhật Mục lục tự động trong Microsoft Word:**
   - Mở `BaoCao_GiuaKy_LTNC.docx` bằng Word → cuộn tới trang **MỤC LỤC**.
   - Nhấn chuột phải vào vùng mục lục → chọn **Update Field** → **Update entire table** → **OK**.
   - Lưu file (`Ctrl + S`).
 - [ ] **3. Kiểm tra lại phần cứng thực tế trước buổi bảo vệ:**
   - Kê bánh xe khỏi mặt đất, cấp nguồn, kết nối Wi-Fi `Phong tang 2` và kiểm tra 4 bánh quay đúng chiều, LED xanh sáng khi sẵn sàng, LED đỏ bật khi đưa tay trước HC-SR04 `< 30 cm`.
-  - Đọc kỹ **Phụ lục B** trong `BaoCao_GiuaKy_LTNC.docx` và file `GIAI_THICH_KY_THUAT_VA_BAO_VE.md` để nắm chắc câu trả lời khi giảng viên hỏi.
+  - Đọc kỹ file `GIAI_THICH_KY_THUAT_VA_BAO_VE.md` để nắm chắc câu trả lời khi giảng viên hỏi.
 - [ ] **4. Gửi email tới `leduyminh@vnu.edu.vn`:**
   - Đính kèm `BaoCao_GiuaKy_LTNC.docx` và thư mục code `firmware/` (hoặc `code_python/`).
 
@@ -33,8 +33,8 @@ File này tổng hợp toàn bộ những việc **bạn cần kiểm tra và ho
 
 ### Checklist cần làm trước khi nén & gửi:
 - [ ] **1. Điền thông tin nhóm** trong `BaoCao_CuoiKy_LTNC.docx`:
-  - Trang bìa: thay `<Họ và tên sinh viên / Nhóm thực hiện>`, `<Mã sinh viên — Mã lớp>`, `<Ghi đúng tên ngành đào tạo>`, `<Họ tên giảng viên>` (TS. Đặng Thế Thắng nếu đúng thầy phụ trách lớp bạn).
-  - Trang Lời cam đoan: điền ngày tháng và thay `<Họ và tên sinh viên nhóm trưởng>`.
+  - Trang bìa: thay `<Họ và tên sinh viên 1>`, `<Mã sinh viên 1>`, `<Họ và tên sinh viên 2>`, `<Mã sinh viên 2>`, `<Mã lớp>`, `<Ghi đúng tên ngành đào tạo>` (tên 3 giảng viên Đỗ Trần Thắng, Lê Duy Minh, Trần Khắc Đệ đã được điền sẵn).
+  - Trang Lời cam đoan: điền ngày tháng và tên 2 sinh viên.
   - Kiểm tra **Bảng 1.1** (phân chia 4 nội dung): nếu nhóm bạn có 2, 3 hoặc 5 người thì ghi thêm tên thành viên phụ trách từng nội dung cho khớp.
 - [ ] **2. Cập nhật Mục lục tự động trong Word:**
   - Mở `BaoCao_CuoiKy_LTNC.docx` → chuột phải vào **MỤC LỤC** → **Update Field** → **Update entire table** → Lưu (`Ctrl + S`).
