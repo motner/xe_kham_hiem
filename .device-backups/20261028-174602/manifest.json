@@ -1,0 +1,38 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/config.py": {
+      "bytes": 6652,
+      "sha256": "84cce9209e5c1cdf055f021b17bd2c662b36d9cecbf4c60d4ee865792872b10a"
+    },
+    "/web_server.py": {
+      "bytes": 6255,
+      "sha256": "83d41f2ae866ae89d0443c28e3ce3a930c05e3eb205884afc926ae58dbc00285"
+    },
+    "/web/index.html": {
+      "bytes": 37844,
+      "sha256": "1761cdbc5522cb34875a6cb5d57186607773a8e1088962d94c4b44b81fd01604"
+    }
+  },
+  "uploaded": {
+    "/config.py": {
+      "bytes": 6917,
+      "sha256": "dbed8b4ffb1e84289c3b75347da87292e24a7412cb947a58968774880312b6a6"
+    },
+    "/web_server.py": {
+      "bytes": 8503,
+      "sha256": "08825864468de65295aca27e6b8186f131c6aea5323f932f3ce5c06baa11a74b"
+    },
+    "/web/index.html": {
+      "bytes": 42788,
+      "sha256": "3578f9bdd2de38ed8941c8c6773a276fd17f8dab83281f5094c412210a4e70cb"
+    }
+  },
+  "committed": [
+    "/config.py",
+    "/web_server.py",
+    "/web/index.html"
+  ],
+  "device_auth_verified": true,
+  "startup_ready": true
+}

@@ -1,0 +1,9 @@
+
+MicroPython v1.29.0 on 2026-08-24; Generic ESP32 module with ESP32
+Type "help()" for more information.
+>>> 
+MPY: soft reboot
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+Boot: {'uptime_ms': 1, 'reason': 'soft_reset', 'cause': 5, 'brownout': False, 'id': 'de61113b5a9a9c6e', 'raw_cause': 1}
+Web/PID san sang. Ctrl+C de dung tat ca dong co.

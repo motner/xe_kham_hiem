@@ -1,0 +1,19 @@
+esptool v5.2.0
+Serial port /dev/ttyUSB0:
+Connecting......
+Connected to ESP32 on /dev/ttyUSB0:
+Chip type:          ESP32-D0WD-V3 (revision v3.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                ec:64:c9:b8:a9:a0
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+
+Reading from 0x0012b000 [==============================] 100.0% 4096/4096 bytes... 
+Read 4096 bytes from 0x0012a000 in 0.4 seconds (85.9 kbit/s) to '/home/sang/xe_esp32/.device-backups/new-board-20261029-153729/probe-12a000.bin'.
+
+Hard resetting via RTS pin...

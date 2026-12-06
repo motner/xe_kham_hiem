@@ -1,0 +1,43 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/web_server.py": {
+      "bytes": 8542,
+      "sha256": "ec7c0fc06f781d87317bab0427314e0e4ad7ee5b22a77578baa11f8b443d9bc2"
+    },
+    "/main.py": {
+      "bytes": 2915,
+      "sha256": "5439e63194bd4f9472364d622915c1cc7cae104fc28b2e781bbb8d058470f070"
+    },
+    "/web/index.html": {
+      "bytes": 43321,
+      "sha256": "ce48f1c13e933a1d7cf42040178c9366639e5c3db8fc09d133dac7c2dec8114b"
+    }
+  },
+  "uploaded": {
+    "/boot_info.py": {
+      "bytes": 2556,
+      "sha256": "d333f0352e830e0d78ed34009aad830569f96f292a86de363a2aeb1c0452508f"
+    },
+    "/web_server.py": {
+      "bytes": 8870,
+      "sha256": "ecc9a9b99b5a9ca83589024e5d246532377a43479d2c767a2f6f4b80414e9195"
+    },
+    "/main.py": {
+      "bytes": 2967,
+      "sha256": "0c4c260ea4a4e9d6e8a7e7ff2a72d95968699e203e3fc258bbef6d21dbdb2ba8"
+    },
+    "/web/index.html": {
+      "bytes": 47639,
+      "sha256": "45f8b6d758939ffc24f72b21156d8f8ce49ad3f47498833f7a421a0288f20abd"
+    }
+  },
+  "committed": [
+    "/boot_info.py",
+    "/web_server.py",
+    "/main.py",
+    "/web/index.html"
+  ],
+  "boot_alert_verified": true,
+  "startup_ready": true
+}

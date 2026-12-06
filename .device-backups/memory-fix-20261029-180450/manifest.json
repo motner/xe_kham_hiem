@@ -1,0 +1,43 @@
+{
+  "board_id_expected": "ec64c9b8a9a0",
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "usb_only_buck_positive_disconnected": true,
+  "uploaded": {
+    "/web_server.py": {
+      "bytes": 10040,
+      "sha256": "93d155f057d777b4c1d9d6bbba8b4a74e87ae736570a3636358b9bad5b01a026"
+    },
+    "/main.py": {
+      "bytes": 3260,
+      "sha256": "766db85b8ac0a00b48dded51e8503469dbd5f3fc85bb5b3511e0cdb8500bc5ee"
+    },
+    "/test_wifi.py": {
+      "bytes": 1428,
+      "sha256": "1dfe84b1cf3c35746e7ead738334e593adae1cc6d5287685a959a0442f81a051"
+    }
+  },
+  "backup": {
+    "/web_server.py": {
+      "bytes": 9551,
+      "sha256": "99724ec249efb7ef0901e56490b6807c820dcf6dfeb71a37ba721ac66e0c2aad"
+    },
+    "/main.py": {
+      "bytes": 3286,
+      "sha256": "897767772802a54a19cb4e698e66b2374d07940a37ee7223d72352ec558c4ad0"
+    },
+    "/test_wifi.py": {
+      "bytes": 1439,
+      "sha256": "16c3c86e209b3e00c1c9081fd5c8846b9fff2bd7cd6d27e9e3d03b2d60a792f3"
+    }
+  },
+  "committed": [
+    "/web_server.py",
+    "/main.py",
+    "/test_wifi.py"
+  ],
+  "board_id": "ec64c9b8a9a0",
+  "byte_verified": true,
+  "startup_ready": true,
+  "startup_brownout": false
+}

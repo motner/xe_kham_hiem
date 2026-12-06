@@ -1,0 +1,40 @@
+{
+  "video": "videos/2aOboRGPBazzb9HjcVQpuh7VShHxRyXeCY2Gsh3A.mp4",
+  "frames": 713,
+  "fps_video": 29.96,
+  "conf_min": 0.5,
+  "process_fps": 52.4,
+  "frames_with": {
+    "chai_nhua": 406,
+    "lon": 0
+  },
+  "percent_frames_with": {
+    "chai_nhua": 56.9,
+    "lon": 0.0
+  },
+  "max_at_once": {
+    "chai_nhua": 3,
+    "lon": 0
+  },
+  "best_frames": [
+    {
+      "file": "best_chai_nhua_1.jpg",
+      "class": "chai_nhua",
+      "conf": 0.921,
+      "time_s": 5.07
+    },
+    {
+      "file": "best_chai_nhua_2.jpg",
+      "class": "chai_nhua",
+      "conf": 0.919,
+      "time_s": 2.2
+    },
+    {
+      "file": "best_chai_nhua_3.jpg",
+      "class": "chai_nhua",
+      "conf": 0.917,
+      "time_s": 10.98
+    }
+  ],
+  "output_video": "runs/so_sanh/rac2/2aOboRGPBazzb9HjcVQpuh7VShHxRyXeCY2Gsh3A/2aOboRGPBazzb9HjcVQpuh7VShHxRyXeCY2Gsh3A_yolo.mp4"
+}

@@ -1,0 +1,6 @@
+
+MPY: soft reboot
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+Boot: {'uptime_ms': 0, 'reason': 'soft_reset', 'cause': 5, 'brownout': False, 'id': '2b42c86f1f409571', 'raw_cause': 1}
+Web/PID san sang. Ctrl+C de dung tat ca dong co.

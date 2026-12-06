@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['plastic-bottle']
+
+roboflow:
+  workspace: fyp-li8zz
+  project: plastic-bottle-2.0
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fyp-li8zz/plastic-bottle-2.0/dataset/4

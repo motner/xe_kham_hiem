@@ -1,0 +1,12 @@
+HTTP I/O error: [Errno 5] EIO
+Traceback (most recent call last):
+  File "<stdin>", line 78, in <module>
+  File "asyncio/core.py", line 1, in run
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "<stdin>", line 68, in native_eio_test
+  File "asyncio/funcs.py", line 1, in wait_for
+  File "asyncio/funcs.py", line 1, in _run
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "<stdin>", line 39, in ping_local
+OSError: [Errno 116] ETIMEDOUT

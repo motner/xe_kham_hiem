@@ -1,0 +1,55 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/boot.py": {
+      "bytes": 139,
+      "sha256": "16f5b4bcb120e9a032242b47967e649a0cc577b41939e81ef7d4b4da181bd17f"
+    },
+    "/index.html": {
+      "bytes": 34467,
+      "sha256": "193021d05bedc2b1335ea8f3df91d5c91b9775690c8652d25a148fcf4b6b2b1d"
+    },
+    "/config.py": {
+      "bytes": 6652,
+      "sha256": "84cce9209e5c1cdf055f021b17bd2c662b36d9cecbf4c60d4ee865792872b10a"
+    },
+    "/encoder.py": {
+      "bytes": 2356,
+      "sha256": "d1dfa4afe27972d86da053987161103b1d4b1cec0b5bff8ce4a3ea1231441c11"
+    },
+    "/motor.py": {
+      "bytes": 1048,
+      "sha256": "e6e481107f428532cfca25bd8de2cc26d5d7abf4c660e50aef7e9a5470664193"
+    },
+    "/pid.py": {
+      "bytes": 1240,
+      "sha256": "b004bbaafeba71a5ee782cb4909b812628d00353ce641bb9aa0996420ae42d18"
+    },
+    "/robot.py": {
+      "bytes": 4771,
+      "sha256": "fcf6fd33ba07eb6dfe0438a803faf9fd58e63f8064cb5be899141fa5af67956d"
+    },
+    "/web_main.py": {
+      "bytes": 132,
+      "sha256": "a5daa71c65402d9a6142088572100841dd87ddd610434ac9b75af2a2a3503104"
+    },
+    "/web_server.py": {
+      "bytes": 6255,
+      "sha256": "83d41f2ae866ae89d0443c28e3ce3a930c05e3eb205884afc926ae58dbc00285"
+    },
+    "/wheel.py": {
+      "bytes": 3158,
+      "sha256": "3966390ac9843b2bf40c05de40385952774d4e7e25e51b3a7cd5742f562c8c0a"
+    },
+    "/wifi.py": {
+      "bytes": 1836,
+      "sha256": "06fd666baa95f281bc68a7afdf5a6d73d822710d0c3e3de2ee718249b3a44444"
+    },
+    "/main.py": {
+      "bytes": 2911,
+      "sha256": "6fc42df62917b068dd8171582aaae15719ff8246329fb60cf0863d572ac7420c"
+    }
+  },
+  "uploaded": {},
+  "committed": []
+}

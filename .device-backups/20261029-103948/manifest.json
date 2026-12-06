@@ -1,0 +1,38 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/config.py": {
+      "bytes": 6999,
+      "sha256": "bb4242cbea38e622ca40519e3d8be23715714fa9c80ad376469c6a3205e2f457"
+    },
+    "/robot.py": {
+      "bytes": 4771,
+      "sha256": "fcf6fd33ba07eb6dfe0438a803faf9fd58e63f8064cb5be899141fa5af67956d"
+    },
+    "/web/index.html": {
+      "bytes": 42780,
+      "sha256": "b7e0f822e358400cb4bfc5003f4c8281027f50d3f843484fe07322e0d6edd18e"
+    }
+  },
+  "uploaded": {
+    "/config.py": {
+      "bytes": 7109,
+      "sha256": "87fb18140325bfbf02b3e717315d1f906815342d40a31e94163386c46c4a1a07"
+    },
+    "/robot.py": {
+      "bytes": 5233,
+      "sha256": "3204f5059e8afbcfeef24f11dec03e316b08b9b6dca569f02682b90074d6f53a"
+    },
+    "/web/index.html": {
+      "bytes": 43321,
+      "sha256": "ce48f1c13e933a1d7cf42040178c9366639e5c3db8fc09d133dac7c2dec8114b"
+    }
+  },
+  "committed": [
+    "/config.py",
+    "/robot.py",
+    "/web/index.html"
+  ],
+  "isolated_stall_test_verified": true,
+  "startup_ready": true
+}

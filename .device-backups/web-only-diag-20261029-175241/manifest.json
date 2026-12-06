@@ -1,0 +1,10 @@
+{
+  "mode": "hardware_disabled_for_wifi_diagnosis",
+  "motor_commands_sent": false,
+  "user_motor_supply_off": true,
+  "buck_positive_disconnected": true,
+  "config_sha256": "0853b887f5d4bb594f5132068e58d7624f1a198aaa78f29535d219ec00ac4d92",
+  "byte_verified": true,
+  "hardware_disabled_verified": true,
+  "web_ready": true
+}

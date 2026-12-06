@@ -1,0 +1,161 @@
+{
+  "bssid": "ec:64:c9:b8:a9:a1",
+  "motor_commands_sent": false,
+  "serial_opened": false,
+  "user_power": "Buck 5V only; USB unplugged; peripherals connected; idle",
+  "samples": [
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 169500,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 110
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 170462,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 86
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 171469,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 84
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 172474,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 100
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 173468,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 69
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 174468,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 68
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 175466,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 79
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 176464,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 72
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 177470,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 62
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 178517,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 153
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 179472,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 84
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 180465,
+        "reason": "brownout",
+        "cause": 1,
+        "brownout": true,
+        "id": "eb557b8394012fe4",
+        "raw_cause": 3
+      },
+      "ms": 61
+    }
+  ],
+  "scan_target": [
+    "EC\\:64\\:C9\\:B8\\:A9\\:A1:ESP32-Web:77:11"
+  ],
+  "association": {
+    "returncode": 0,
+    "error": ""
+  },
+  "icmp": "PING 192.168.4.1 (192.168.4.1) 56(84) bytes of data.\n64 bytes from 192.168.4.1: icmp_seq=1 ttl=64 time=38.7 ms\n64 bytes from 192.168.4.1: icmp_seq=2 ttl=64 time=7.45 ms\n64 bytes from 192.168.4.1: icmp_seq=3 ttl=64 time=20.2 ms\n64 bytes from 192.168.4.1: icmp_seq=4 ttl=64 time=7.95 ms\n64 bytes from 192.168.4.1: icmp_seq=5 ttl=64 time=16.8 ms\n64 bytes from 192.168.4.1: icmp_seq=6 ttl=64 time=13.2 ms\n64 bytes from 192.168.4.1: icmp_seq=7 ttl=64 time=1.75 ms\n64 bytes from 192.168.4.1: icmp_seq=8 ttl=64 time=8.53 ms\n64 bytes from 192.168.4.1: icmp_seq=9 ttl=64 time=12.5 ms\n64 bytes from 192.168.4.1: icmp_seq=10 ttl=64 time=54.3 ms\n\n--- 192.168.4.1 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 9010ms\nrtt min/avg/max/mdev = 1.752/18.134/54.294/15.402 ms\n",
+  "wifi_restored": true
+}

@@ -1,0 +1,6 @@
+path: /home/sang/xe_esp32/datasets/xe_v1_test
+train: test/images
+val: test/images
+test: test/images
+nc: 2
+names: [chai_nhua, lon]

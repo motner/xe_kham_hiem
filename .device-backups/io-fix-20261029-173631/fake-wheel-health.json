@@ -1,0 +1,9 @@
+{
+  "motor_supply_off_user_confirmed": true,
+  "requested_rpm": 0,
+  "ram_only_health": true,
+  "four_fake_wheels_no_gpio": true,
+  "browser_returncode": 1,
+  "health_rows": [],
+  "restored_web_ready": true
+}

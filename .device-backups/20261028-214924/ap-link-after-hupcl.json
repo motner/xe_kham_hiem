@@ -1,0 +1,146 @@
+{
+  "original_connection": "Phong tang 2",
+  "expected_channel": 11,
+  "power_save_profile": "disable",
+  "motor_commands_sent": false,
+  "elapsed_seconds": 35.2,
+  "requests": 60,
+  "passed": 34,
+  "failures": [
+    {
+      "sample": 35,
+      "elapsed": 20.6,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "sample": 36,
+      "elapsed": 22.6,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "sample": 37,
+      "elapsed": 23.7,
+      "error": "<urlopen error [Errno 113] No route to host>"
+    },
+    {
+      "sample": 38,
+      "elapsed": 23.9,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 39,
+      "elapsed": 24.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 40,
+      "elapsed": 24.7,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 41,
+      "elapsed": 25.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 42,
+      "elapsed": 25.7,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 43,
+      "elapsed": 26.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 44,
+      "elapsed": 26.8,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 45,
+      "elapsed": 27.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 46,
+      "elapsed": 27.8,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 47,
+      "elapsed": 28.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 48,
+      "elapsed": 28.7,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 49,
+      "elapsed": 29.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 50,
+      "elapsed": 29.7,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 51,
+      "elapsed": 30.2,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 52,
+      "elapsed": 30.8,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 53,
+      "elapsed": 31.3,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 54,
+      "elapsed": 31.7,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 55,
+      "elapsed": 32.3,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 56,
+      "elapsed": 32.8,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 57,
+      "elapsed": 33.3,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 58,
+      "elapsed": 33.9,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 59,
+      "elapsed": 34.3,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "sample": 60,
+      "elapsed": 34.8,
+      "error": "HTTP Error 401: Unauthorized"
+    }
+  ],
+  "max_latency_ms": 1340.2,
+  "average_latency_ms": 266.5,
+  "link_info": "*:ESP32-Web:62:11",
+  "logout_error": "HTTP Error 401: Unauthorized",
+  "original_wifi_restored": true
+}

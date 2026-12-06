@@ -1,0 +1,10 @@
+{
+  "seconds": 300.1,
+  "brownouts": 0,
+  "boot_headers": 1,
+  "traceback": false,
+  "startup_ready": true,
+  "motor_commands_sent": false,
+  "usb_only_no_peripherals": true,
+  "serial_hupcl_disabled": true
+}

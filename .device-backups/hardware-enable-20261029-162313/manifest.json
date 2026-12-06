@@ -1,0 +1,132 @@
+{
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "buck_positive_disconnected_user_confirmed": true,
+  "usb_only": true,
+  "board_id": "ec64c9b8a9a0",
+  "previous_config_sha256": "0595416626d9146602bb003974ac23d9af9fe9812142087e35f96225bee0b677",
+  "uploaded_config_sha256": "66347cf09b4543d7303d85df623c58aad7848ccbda84f859011274bf5ea0df28",
+  "byte_verified": true,
+  "hardware_probe": {
+    "command_timeout_ms": 700,
+    "encoder_ready": true,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "wheel_faults": [],
+    "device": "esp32-web",
+    "loop_ms": 0,
+    "fault": null,
+    "armed": false,
+    "max_rpm": 120,
+    "wheels": [
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "front_left",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      },
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "rear_right",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      },
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "rear_left",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      },
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "front_right",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      }
+    ],
+    "reason": "boot",
+    "motor_ready": true,
+    "stop_all_on_encoder_stall": false
+  },
+  "hardware_enabled": true,
+  "startup_ready": true,
+  "startup_brownout": false,
+  "api_checks": [
+    {
+      "file": "api-check-162412.json",
+      "samples": 0,
+      "failures": 0,
+      "wifi_restored": true
+    },
+    {
+      "file": "api-check-162516.json",
+      "samples": 10,
+      "failures": 9,
+      "wifi_restored": true
+    },
+    {
+      "file": "api-check-162805.json",
+      "samples": 10,
+      "failures": 0,
+      "wifi_restored": true
+    }
+  ],
+  "simultaneous_monitor": {
+    "seconds": 37.3,
+    "api_started_s": 10.0,
+    "all_boot_headers": 1,
+    "during_api_boot_headers": 0,
+    "during_api_brownouts": 0,
+    "during_api_traceback": false,
+    "during_api_tail": "",
+    "motor_commands_sent": false
+  },
+  "loaded_motor_test_performed": false,
+  "next_step": "Await voltage checks at buck output, ESP32 5V/VIN and 3V3 during idle connection failure; no motor test yet.",
+  "limitation": "Intermittent API timeout reproduced once; later 10/10 idle API passed. Cause not established.",
+  "external_power_idle_probe": {
+    "file": "external-power-probe-163642.json",
+    "serial_opened": false,
+    "motor_commands_sent": false,
+    "http_samples": 12,
+    "http_successes": 12,
+    "boot": {
+      "uptime_ms": 169500,
+      "reason": "brownout",
+      "cause": 1,
+      "brownout": true,
+      "id": "eb557b8394012fe4",
+      "raw_cause": 3
+    },
+    "wifi_restored": true,
+    "limitation": "Brownout confirmed for latest boot; no reset observed during these twelve seconds. Root component and cause of every prior timeout not established."
+  }
+}

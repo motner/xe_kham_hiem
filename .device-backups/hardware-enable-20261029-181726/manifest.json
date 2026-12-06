@@ -1,0 +1,82 @@
+{
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "buck_positive_disconnected_user_confirmed": true,
+  "usb_only": true,
+  "board_id": "ec64c9b8a9a0",
+  "previous_config_sha256": "0853b887f5d4bb594f5132068e58d7624f1a198aaa78f29535d219ec00ac4d92",
+  "uploaded_config_sha256": "51f73ff77111766df94ea5ca909fbb03ffec15c3191718ea096ce476a9decff0",
+  "byte_verified": true,
+  "hardware_probe": {
+    "command_timeout_ms": 700,
+    "encoder_ready": true,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "wheel_faults": [],
+    "device": "esp32-web",
+    "loop_ms": 0,
+    "fault": null,
+    "armed": false,
+    "max_rpm": 120,
+    "wheels": [
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "front_left",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      },
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "rear_right",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      },
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "rear_left",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      },
+      {
+        "pulses": 0,
+        "pwm": 0.0,
+        "distance_m": 0.0,
+        "fault": null,
+        "requested_rpm": 0.0,
+        "diameter_mm": 60,
+        "counts_per_rev": 20,
+        "name": "front_right",
+        "rpm": 0.0,
+        "target_rpm": 0.0,
+        "signed_rpm": null
+      }
+    ],
+    "reason": "boot",
+    "motor_ready": true,
+    "stop_all_on_encoder_stall": false
+  },
+  "hardware_enabled": true,
+  "startup_ready": true,
+  "startup_brownout": false
+}

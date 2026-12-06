@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Metal', 'can']
+
+roboflow:
+  workspace: snap-ml
+  project: can-a8pgu
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/snap-ml/can-a8pgu/dataset/2

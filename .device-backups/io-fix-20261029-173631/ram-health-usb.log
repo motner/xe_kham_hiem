@@ -1,0 +1,19 @@
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+Boot: {'uptime_ms': 1, 'reason': 'power_on', 'cause': 1, 'brownout': False, 'id': '6906e04f2283aa44', 'raw_cause': 1}
+Web/PID san sang. Ctrl+C de dung tat ca dong co.
+HEALTH_JSON:{"sockets": 0, "loop_ms": 51.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 46432, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 39344, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 32128, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 49.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 49680, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 51.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 43008, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 49.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 36208, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 1, "loop_ms": 43.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 1, "free": 44816, "ap": true, "client_connected": true}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "boot", "http_active": 0, "free": 22048, "ap": true, "client_connected": true}
+HEALTH_JSON:{"sockets": 2, "loop_ms": 48.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 2, "free": 39536, "ap": true, "client_connected": true}
+HEALTH_JSON:{"sockets": 3, "loop_ms": 58.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 3, "free": 31824, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 0, "free": 20352, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 0, "free": 32304, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 51.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 0, "free": 43184, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 0, "free": 12544, "ap": true, "client_connected": false}
+HEALTH_JSON:{"sockets": 0, "loop_ms": 50.0, "fault": null, "armed": false, "pwm": [0, 0, 0, 0], "counts": [0, 0, 0, 0], "reason": "released", "http_active": 0, "free": 24048, "ap": true, "client_connected": false}

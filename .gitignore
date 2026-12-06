@@ -1,15 +1,9 @@
+# Chi bo nhung thu khong dung duoc tren may khac hoac qua nang cho GitHub.
+# Moi truong Python (6 GB, co file > 100 MB): may moi tu tao lai theo README.
+.venv-yolo/
 __pycache__/
 *.py[cod]
-.device-backups/
+# Cache tim kiem cua VS Code (1,4 GB, tu sinh lai)
 .vscode/browse.vc.db*
-
-# Du lieu va ket qua huan luyen YOLO (nang, khong dua len git)
-datasets/
-runs/
-.venv-yolo/
-*.pt
-videos/
-
-# Log train, file khoa cua LibreOffice
-*.log
+# File khoa tam cua LibreOffice khi dang mo bao cao
 .~lock.*

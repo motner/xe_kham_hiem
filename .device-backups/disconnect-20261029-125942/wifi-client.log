@@ -1,0 +1,180 @@
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 38:3e:51:6f:a3:61 [PTK=CCMP GTK=CCMP]
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 38:3e:51:6f:a3:61 completed [id=0 id_str=]
+Oct 29 12:39:24 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:39:32 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=3 locally_generated=1
+Oct 29 12:39:32 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:39:32 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:39:33 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:33 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:34 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:34 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:35 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 5c:92:5e:b2:9f:7c
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 5c:92:5e:b2:9f:7c [PTK=CCMP GTK=CCMP]
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 5c:92:5e:b2:9f:7c completed [id=0 id_str=]
+Oct 29 12:39:38 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=5c:92:5e:b2:9f:7c reason=3 locally_generated=1
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Failed to initiate AP scan
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:40:21 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:40:22 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:40:22 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Failed to initiate AP scan
+Oct 29 12:40:22 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:40:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 38:3e:51:6f:a3:61 [PTK=CCMP GTK=CCMP]
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 38:3e:51:6f:a3:61 completed [id=0 id_str=]
+Oct 29 12:40:25 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:41:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=4 locally_generated=1
+Oct 29 12:41:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:41:58 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:41:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:05 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:05 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 38:3e:51:6f:a3:61 [PTK=CCMP GTK=CCMP]
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 38:3e:51:6f:a3:61 completed [id=0 id_str=]
+Oct 29 12:42:07 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:42:09 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=4 locally_generated=1
+Oct 29 12:42:09 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:42:11 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:11 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:11 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:11 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:42:12 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 5c:92:5e:b2:9f:7c
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 5c:92:5e:b2:9f:7c [PTK=CCMP GTK=CCMP]
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 5c:92:5e:b2:9f:7c completed [id=0 id_str=]
+Oct 29 12:42:13 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:46:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=5c:92:5e:b2:9f:7c reason=3 locally_generated=1
+Oct 29 12:46:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:46:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:46:53 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:46:53 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:46:53 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 38:3e:51:6f:a3:61 [PTK=CCMP GTK=CCMP]
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 38:3e:51:6f:a3:61 completed [id=0 id_str=]
+Oct 29 12:46:57 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:47:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=3 locally_generated=1
+Oct 29 12:47:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:47:38 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:47:39 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:47:39 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:47:40 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:47:40 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 5c:92:5e:b2:9f:7c
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 5c:92:5e:b2:9f:7c [PTK=CCMP GTK=CCMP]
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 5c:92:5e:b2:9f:7c completed [id=0 id_str=]
+Oct 29 12:47:43 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:49:47 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=5c:92:5e:b2:9f:7c reason=3 locally_generated=1
+Oct 29 12:49:47 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:49:47 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:49:47 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:49:47 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Failed to initiate AP scan
+Oct 29 12:49:47 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:49:48 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:49:48 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Failed to initiate AP scan
+Oct 29 12:49:48 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:49:50 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:49:50 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 38:3e:51:6f:a3:61 [PTK=CCMP GTK=CCMP]
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 38:3e:51:6f:a3:61 completed [id=0 id_str=]
+Oct 29 12:49:52 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:53:16 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=4 locally_generated=1
+Oct 29 12:53:16 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:53:18 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 38:3e:51:6f:a3:61 [PTK=CCMP GTK=CCMP]
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 38:3e:51:6f:a3:61 completed [id=0 id_str=]
+Oct 29 12:53:19 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=3 locally_generated=1
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Failed to initiate AP scan
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:53:55 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:53:56 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Reject scan trigger since one is already pending
+Oct 29 12:53:56 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Failed to initiate AP scan
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 5c:92:5e:b2:9f:7c
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 5c:92:5e:b2:9f:7c [PTK=CCMP GTK=CCMP]
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 5c:92:5e:b2:9f:7c completed [id=0 id_str=]
+Oct 29 12:53:59 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring
+Oct 29 12:55:18 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=5c:92:5e:b2:9f:7c reason=3 locally_generated=1
+Oct 29 12:55:18 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DSCP-POLICY clear_all
+Oct 29 12:55:18 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:55:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:19 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:55:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 38:3e:51:6f:a3:61 (SSID='ESP32-Web' freq=2462 MHz)
+Oct 29 12:55:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 38:3e:51:6f:a3:61
+Oct 29 12:55:24 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:55:28 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-DISCONNECTED bssid=38:3e:51:6f:a3:61 reason=15
+Oct 29 12:55:28 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: 4-Way Handshake failed - pre-shared key may be incorrect
+Oct 29 12:55:28 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SSID-TEMP-DISABLED id=0 ssid="ESP32-Web" auth_failures=1 duration=10 reason=WRONG_KEY
+Oct 29 12:55:28 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Oct 29 12:55:32 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:32 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:32 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:33 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:33 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: SME: Trying to authenticate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Trying to associate with 5c:92:5e:b2:9f:7c (SSID='Phong tang 2' freq=2417 MHz)
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: Associated with 5c:92:5e:b2:9f:7c
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: WPA: Key negotiation completed with 5c:92:5e:b2:9f:7c [PTK=CCMP GTK=CCMP]
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: wlo1: CTRL-EVENT-CONNECTED - Connection to 5c:92:5e:b2:9f:7c completed [id=0 id_str=]
+Oct 29 12:55:36 sang-LOQ-15ARP9 wpa_supplicant[694]: bgscan simple: Failed to enable signal strength monitoring

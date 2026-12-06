@@ -1,0 +1,47 @@
+{
+  "target_bssid": "ec:64:c9:b8:a9:a1",
+  "samples": [
+    {
+      "boot": {
+        "uptime_ms": 86735,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "c73d512d03f90197",
+        "raw_cause": 1
+      },
+      "ms": 131,
+      "fault": null
+    },
+    {
+      "error": "timed out"
+    },
+    {
+      "error": "timed out"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "motor_commands_sent": false,
+  "radio": "wlo1      IEEE 802.11  ESSID:\"ESP32-Web\"  \n          Mode:Managed  Frequency:2.462 GHz  Access Point: EC:64:C9:B8:A9:A1   \n          Bit Rate=6 Mb/s   Tx-Power=3 dBm   \n          Retry short limit:7   RTS thr:off   Fragment thr:off\n          Power Management:off\n          Link Quality=70/70  Signal level=-35 dBm  \n          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0\n          Tx excessive retries:0  Invalid misc:0   Missed beacon:0\n\n",
+  "wifi_restored": true
+}

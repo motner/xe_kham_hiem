@@ -1,0 +1,286 @@
+{
+  "samples": [
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    },
+    {
+      "connected": true,
+      "ready": false,
+      "authenticated": true,
+      "label": "\u25cf ESP32 tr\u1ef1c tuy\u1ebfn",
+      "boot": "f044eb258f6baa5c",
+      "notice": "\u0110i\u1ec1n ch\u00e2n GPIO, th\u00f4ng s\u1ed1 encoder, PID v\u00e0 b\u1eadt HARDWARE_ENABLED trong config.py. C\u00f3 th\u1ec3 ch\u1ecdn m\u00f4 ph\u1ecfng \u0111\u1ec3 th\u1eed giao di\u1ec7n."
+    }
+  ],
+  "new_board_bssid": "ec:64:c9:b8:a9:a1",
+  "no_motor_commands": true
+}

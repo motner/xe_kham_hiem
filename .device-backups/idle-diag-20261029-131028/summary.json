@@ -1,0 +1,14 @@
+{
+  "diagnostic_duration_seconds": 300,
+  "api_test_phases": 2,
+  "api_samples": 76,
+  "api_errors": 0,
+  "boot_ids": [
+    "a76f3fc0bca8a1ab"
+  ],
+  "brownout_log": false,
+  "no_physical_motor_commands": true,
+  "diagnostic_script_only_in_ram": true,
+  "normal_main_restarted": true,
+  "note": "KeyboardInterrupt at test end is intentional. Samples in two short phases, not a continuous 5-minute API test. User reports iPhone also fails when idle; root cause still unconfirmed. USB device autosuspend control=on, runtime active; pm=1 alone is not proof of AP sleeping (IDF docs: modem sleep is STA-only)."
+}

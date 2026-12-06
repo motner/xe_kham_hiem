@@ -1,0 +1,19 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/web/index.html": {
+      "bytes": 34467,
+      "sha256": "193021d05bedc2b1335ea8f3df91d5c91b9775690c8652d25a148fcf4b6b2b1d"
+    }
+  },
+  "uploaded": {
+    "/web/index.html": {
+      "bytes": 37844,
+      "sha256": "1761cdbc5522cb34875a6cb5d57186607773a8e1088962d94c4b44b81fd01604"
+    }
+  },
+  "committed": [
+    "/web/index.html"
+  ],
+  "startup_ready": true
+}

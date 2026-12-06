@@ -1,0 +1,9 @@
+{
+  "seconds": 296.5,
+  "boot_headers": 1,
+  "brownouts": 0,
+  "traceback": true,
+  "startup_ready": true,
+  "agent_motor_commands_sent": false,
+  "test": "User manual joystick test; USB ESP32 supply, buck OUT+ disconnected; external motor supply enabled only by user."
+}

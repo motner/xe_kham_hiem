@@ -1,0 +1,138 @@
+{
+  "cycles": [
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 93949,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "2b42c86f1f409571",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 95200,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "2b42c86f1f409571",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 96454,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "2b42c86f1f409571",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    }
+  ],
+  "bssid": "ec:64:c9:b8:a9:a1",
+  "requested_rpm": 0,
+  "arm_control_stop_requests_sent": true,
+  "motor_movement_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "html_byte_verified_http": true,
+  "error": "{'exceptionId': 1, 'text': 'Uncaught (in promise) TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms', 'lineNumber': 0, 'columnNumber': 0, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms\\n    at requestJSON (http://192.168.4.1/:308:19)\\n    at async <anonymous>:8:43', 'objectId': '-6237082031435758177.1.1'}}",
+  "wifi_restored": true
+}

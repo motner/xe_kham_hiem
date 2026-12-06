@@ -1,0 +1,108 @@
+{
+  "board_id_expected": "ec64c9b8a9a0",
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "usb_only_buck_positive_disconnected": true,
+  "uploaded": {
+    "/http_transport.py": {
+      "bytes": 5175,
+      "sha256": "fa9edb94438a889b099e484660eae5a4226a764181752ac63c3d51b8ec5967f9"
+    },
+    "/web_server.py": {
+      "bytes": 9551,
+      "sha256": "99724ec249efb7ef0901e56490b6807c820dcf6dfeb71a37ba721ac66e0c2aad"
+    },
+    "/main.py": {
+      "bytes": 3286,
+      "sha256": "897767772802a54a19cb4e698e66b2374d07940a37ee7223d72352ec558c4ad0"
+    }
+  },
+  "backup": {
+    "/http_transport.py": {
+      "previously_absent": true
+    },
+    "/web_server.py": {
+      "bytes": 9079,
+      "sha256": "3a7fcbb38a5ff819e6da45e8e31b99ac97c3f7775eb289feaa51350e8bbea1a1"
+    },
+    "/main.py": {
+      "bytes": 2967,
+      "sha256": "0c4c260ea4a4e9d6e8a7e7ff2a72d95968699e203e3fc258bbef6d21dbdb2ba8"
+    }
+  },
+  "committed": [
+    "/http_transport.py",
+    "/web_server.py",
+    "/main.py"
+  ],
+  "board_id": "ec64c9b8a9a0",
+  "byte_verified": true,
+  "native_eio_selftest": {
+    "no_motor_gpio_initialized": true,
+    "write_eio": true,
+    "read_eio": true,
+    "listener_eio": true,
+    "healthy_http_handlers": 3
+  },
+  "native_selftest_note": "Fault sockets injected on board; healthy HTTP handlers and real listener reopen checked. TCP loopback selftest timed out; external Wi-Fi checks follow separately.",
+  "startup_ready": true,
+  "startup_brownout": false,
+  "host_tests": {
+    "unittest_passed": 51,
+    "joystick_node": "passed"
+  },
+  "external_socket_check": {
+    "file": "socket-check-174146.json",
+    "samples": 80,
+    "failures": 0,
+    "overload_closed": 6,
+    "boot_ids": [
+      "2b42c86f1f409571"
+    ],
+    "wifi_restored": true
+  },
+  "zero_rpm_browser_checks": [
+    {
+      "file": "release-browser-174234.json",
+      "cycles_completed": 3,
+      "error": "{'exceptionId': 1, 'text': 'Uncaught (in promise) TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms', 'lineNumber': 0, 'columnNumber': 0, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms\\n    at requestJSON (http://192.168.4.1/:308:19)\\n    at async <anonymous>:8:43', 'objectId': '-6237082031435758177.1.1'}}",
+      "wifi_restored": true
+    },
+    {
+      "file": "release-browser-174514.json",
+      "cycles_completed": 0,
+      "error": "{'exceptionId': 1, 'text': 'Uncaught (in promise) TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms', 'lineNumber': 0, 'columnNumber': 0, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms\\n    at requestJSON (http://192.168.4.1/:308:19)\\n    at async <anonymous>:8:43', 'objectId': '4170218925617400893.1.1'}}",
+      "wifi_restored": true
+    },
+    {
+      "file": "release-browser-174856.json",
+      "cycles_completed": 0,
+      "error": "{'exceptionId': 1, 'text': 'Uncaught (in promise) TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms', 'lineNumber': 0, 'columnNumber': 0, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms\\n    at requestJSON (http://192.168.4.1/:308:19)\\n    at async <anonymous>:8:43', 'objectId': '-640292110229703222.1.1'}}",
+      "wifi_restored": true
+    }
+  ],
+  "simultaneous_usb": {
+    "seconds": 30.3,
+    "during_test_boot_headers": 0,
+    "during_test_brownouts": 0,
+    "during_test_traceback": false,
+    "during_test_http_io_errors": 0,
+    "during_test_tail": "",
+    "rpm": 0,
+    "motor_supply_off": true
+  },
+  "ram_health": {
+    "file": "ram-health.json",
+    "samples": 15,
+    "all_pwm_zero": true,
+    "all_encoder_counts_zero": true,
+    "loop_ms_min": 43.0,
+    "loop_ms_max": 58.0,
+    "faults": [
+      null
+    ],
+    "restored_web_ready": true
+  },
+  "current_config": "HARDWARE_ENABLED=False uploaded separately for diagnosis; see web-only-diag-20261029-175241",
+  "limitation": "Native EIO isolation works and app stays running in later observed timeout, but intermittent HTTP timeout remains even at zero RPM. Do not claim driving connection fixed."
+}

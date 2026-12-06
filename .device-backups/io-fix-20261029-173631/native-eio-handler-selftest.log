@@ -1,0 +1,4 @@
+HTTP I/O error: [Errno 5] EIO
+HTTP I/O error: [Errno 5] EIO
+HTTP I/O error: [Errno 5] EIO
+NATIVE_EIO_SELFTEST_JSON:{"no_motor_gpio_initialized": true, "write_eio": true, "read_eio": true, "listener_eio": true, "healthy_http_handlers": 3}

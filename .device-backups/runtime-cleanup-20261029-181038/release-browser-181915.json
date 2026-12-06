@@ -1,0 +1,431 @@
+{
+  "cycles": [
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 78085,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 78937,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 80190,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 81056,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 81954,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 82911,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 83844,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 84931,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 85962,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    },
+    {
+      "connected": true,
+      "ready": true,
+      "session": null,
+      "pointer": null,
+      "direction": "stop",
+      "idleControlRequests": 0,
+      "http": 200,
+      "armed": false,
+      "fault": null,
+      "boot": {
+        "uptime_ms": 87047,
+        "reason": "soft_reset",
+        "cause": 5,
+        "brownout": false,
+        "id": "cb81b659c96e212e",
+        "raw_cause": 1
+      },
+      "wheels": [
+        {
+          "name": "front_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_right",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "rear_left",
+          "pwm": 0,
+          "target": 0
+        },
+        {
+          "name": "front_right",
+          "pwm": 0,
+          "target": 0
+        }
+      ],
+      "target": 0
+    }
+  ],
+  "bssid": "ec:64:c9:b8:a9:a1",
+  "requested_rpm": 0,
+  "arm_control_stop_requests_sent": true,
+  "motor_movement_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "html_byte_verified_http": true,
+  "wifi_restored": true
+}

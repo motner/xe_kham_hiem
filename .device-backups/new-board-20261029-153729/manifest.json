@@ -1,0 +1,128 @@
+{
+  "port": "/dev/ttyUSB0",
+  "chip": "ESP32-D0WD-V3 rev3.1",
+  "mac": "ec:64:c9:b8:a9:a0",
+  "usb": "CP2102",
+  "flash_size": 4194304,
+  "factory_flash_backup": {
+    "path": "/home/sang/xe_esp32/.device-backups/new-board-20261029-153729/factory-flash.bin",
+    "sha256": "be4c514f823ede6b8ccc7c14265e2ee16d7aa9b318a10ec4f498570f41351936"
+  },
+  "motor_commands_sent": false,
+  "backup_note": "Head 0..0x12a000 validated per 4KiB MD5 at 230400; tail validated by esptool at 115200; high-baud reads failed at same boundary.",
+  "micropython": {
+    "url": "https://micropython.org/resources/firmware/ESP32_GENERIC-20260824-v1.29.0.bin",
+    "file": "/tmp/xe-esp32-new-board/ESP32_GENERIC-20260824-v1.29.0.bin",
+    "bytes": 1790544,
+    "sha256": "e67ad6015a0a504c1fec9aa9bbf589d0432ed28e62546f4f8dd8a147f8bd95f6"
+  },
+  "factory_backup_device_verified": true,
+  "flash_erased": true,
+  "micropython_written": true,
+  "uploaded": {
+    "/boot_info.py": {
+      "bytes": 2556,
+      "sha256": "d333f0352e830e0d78ed34009aad830569f96f292a86de363a2aeb1c0452508f"
+    },
+    "/config.py": {
+      "bytes": 7164,
+      "sha256": "0595416626d9146602bb003974ac23d9af9fe9812142087e35f96225bee0b677"
+    },
+    "/encoder.py": {
+      "bytes": 2356,
+      "sha256": "d1dfa4afe27972d86da053987161103b1d4b1cec0b5bff8ce4a3ea1231441c11"
+    },
+    "/motor.py": {
+      "bytes": 1048,
+      "sha256": "e6e481107f428532cfca25bd8de2cc26d5d7abf4c660e50aef7e9a5470664193"
+    },
+    "/pid.py": {
+      "bytes": 1240,
+      "sha256": "b004bbaafeba71a5ee782cb4909b812628d00353ce641bb9aa0996420ae42d18"
+    },
+    "/robot.py": {
+      "bytes": 5233,
+      "sha256": "3204f5059e8afbcfeef24f11dec03e316b08b9b6dca569f02682b90074d6f53a"
+    },
+    "/web_main.py": {
+      "bytes": 132,
+      "sha256": "a5daa71c65402d9a6142088572100841dd87ddd610434ac9b75af2a2a3503104"
+    },
+    "/web_server.py": {
+      "bytes": 8870,
+      "sha256": "ecc9a9b99b5a9ca83589024e5d246532377a43479d2c767a2f6f4b80414e9195"
+    },
+    "/wheel.py": {
+      "bytes": 3158,
+      "sha256": "3966390ac9843b2bf40c05de40385952774d4e7e25e51b3a7cd5742f562c8c0a"
+    },
+    "/wifi.py": {
+      "bytes": 1883,
+      "sha256": "7dff3502388f81d29594a244f9b69306e0344b2bf3febe450f117a91c8c83a2b"
+    },
+    "/web/index.html": {
+      "bytes": 48154,
+      "sha256": "9b06985e092026b146721035c497fff5d0d1e26907342714b340790bbd4b2695"
+    },
+    "/test_wifi.py": {
+      "bytes": 1439,
+      "sha256": "16c3c86e209b3e00c1c9081fd5c8846b9fff2bd7cd6d27e9e3d03b2d60a792f3"
+    },
+    "/main.py": {
+      "bytes": 2967,
+      "sha256": "0c4c260ea4a4e9d6e8a7e7ff2a72d95968699e203e3fc258bbef6d21dbdb2ba8"
+    }
+  },
+  "identity_probe": "MICROPYTHON: 3.4.0; MicroPython v1.29.0 on 2026-08-24\r\nBOARD_ID: ec64c9b8a9a0\r\nAP_MAC: ec:64:c9:b8:a9:a1\r\nHARDWARE_LOCK_VERIFIED\r\n",
+  "hardware_enabled": false,
+  "byte_verification": true,
+  "ap_mac": "ec:64:c9:b8:a9:a1",
+  "startup_ready": true,
+  "startup_brownout": false,
+  "verification": {
+    "usb_monitor": {
+      "file": "stability-usb.json",
+      "seconds": 300.1,
+      "brownouts": 0,
+      "boot_headers": 1,
+      "traceback": false,
+      "startup_ready": true,
+      "motor_commands_sent": false,
+      "usb_only_no_peripherals": true,
+      "serial_hupcl_disabled": true,
+      "expected_reset_on_serial_open": true,
+      "unexpected_resets": 0
+    },
+    "authenticated_api": {
+      "file": "api-check-160022.json",
+      "samples": 35,
+      "successes": 35,
+      "latency_ms_min": 50,
+      "latency_ms_median": 64,
+      "latency_ms_max": 87,
+      "boot_ids": [
+        "f044eb258f6baa5c"
+      ],
+      "wifi_restored": true
+    },
+    "browser_after_serial_closed": {
+      "file": "browser-160833.json",
+      "samples": 35,
+      "connected_samples": 35,
+      "authenticated_samples": 35,
+      "hardware_locked_samples": 35,
+      "boot_ids": [
+        "f044eb258f6baa5c"
+      ],
+      "manual_status_http": 200,
+      "render": "ok",
+      "wifi_restored": true
+    },
+    "user_iphone_report": "Currently testing; page still connected. Three-minute completion not yet confirmed.",
+    "scope": "New board USB only, no peripherals; external power, motors, encoders and loaded operation not tested.",
+    "host_tests": {
+      "unittest_passed": 43,
+      "joystick_node": "passed"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+Boot: {'uptime_ms': 0, 'reason': 'power_on', 'cause': 1, 'brownout': False, 'id': '824dff45b23121d7', 'raw_cause': 1}
+Traceback (most recent call last):
+  File "<stdin>", line 69, in <module>
+  File "asyncio/core.py", line 1, in run
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "<stdin>", line 60, in health_run
+  File "main.py", line 76, in run
+  File "web_server.py", line 41, in start
+  File "http_transport.py", line 168, in start_server
+  File "http_transport.py", line 81, in open_listener
+OSError: [Errno 112] EADDRINUSE
+>

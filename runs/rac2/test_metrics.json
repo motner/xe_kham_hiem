@@ -1,0 +1,22 @@
+{
+  "split": "test",
+  "model": "/home/sang/xe_esp32/runs/rac2/weights/best.pt",
+  "mAP50": 0.9509,
+  "mAP50-95": 0.7732,
+  "precision": 0.9263,
+  "recall": 0.8656,
+  "per_class": {
+    "chai_nhua": {
+      "precision": 0.9196,
+      "recall": 0.8473,
+      "mAP50": 0.9453,
+      "mAP50-95": 0.74
+    },
+    "lon": {
+      "precision": 0.9329,
+      "recall": 0.8839,
+      "mAP50": 0.9566,
+      "mAP50-95": 0.8064
+    }
+  }
+}

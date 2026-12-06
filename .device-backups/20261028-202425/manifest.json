@@ -1,0 +1,34 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/web_server.py": {
+      "bytes": 8503,
+      "sha256": "08825864468de65295aca27e6b8186f131c6aea5323f932f3ce5c06baa11a74b"
+    },
+    "/web/index.html": {
+      "bytes": 42788,
+      "sha256": "3578f9bdd2de38ed8941c8c6773a276fd17f8dab83281f5094c412210a4e70cb"
+    }
+  },
+  "uploaded": {
+    "/web_server.py": {
+      "bytes": 8542,
+      "sha256": "ec7c0fc06f781d87317bab0427314e0e4ad7ee5b22a77578baa11f8b443d9bc2"
+    },
+    "/web/index.html": {
+      "bytes": 42780,
+      "sha256": "b7e0f822e358400cb4bfc5003f4c8281027f50d3f843484fe07322e0d6edd18e"
+    }
+  },
+  "committed": [
+    "/web_server.py",
+    "/web/index.html"
+  ],
+  "device_auth_verified": true,
+  "startup_ready": true,
+  "initial_startup_ready": false,
+  "startup_followup_log": "startup-followup.log",
+  "followup_monitor_seconds": 20,
+  "followup_brownout_messages": 0,
+  "initial_brownout_observed": true
+}

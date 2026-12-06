@@ -1,0 +1,110 @@
+{
+  "bssid": "ec:64:c9:b8:a9:a1",
+  "motor_commands_sent": false,
+  "serial_opened": false,
+  "user_power": "Last confirmed USB ESP32 supply, buck OUT+ disconnected; current motor state not yet confirmed",
+  "samples": [
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 572332,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "e2c5bab40c5e1d2c",
+        "raw_cause": 1
+      },
+      "ms": 124
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 573303,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "e2c5bab40c5e1d2c",
+        "raw_cause": 1
+      },
+      "ms": 76
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 574279,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "e2c5bab40c5e1d2c",
+        "raw_cause": 1
+      },
+      "ms": 66
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 575320,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "e2c5bab40c5e1d2c",
+        "raw_cause": 1
+      },
+      "ms": 107
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 576334,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "e2c5bab40c5e1d2c",
+        "raw_cause": 1
+      },
+      "ms": 935
+    },
+    {
+      "http": 200,
+      "boot": {
+        "uptime_ms": 577279,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "e2c5bab40c5e1d2c",
+        "raw_cause": 1
+      },
+      "ms": 55
+    },
+    {
+      "error": "timed out"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "scan_target": [
+    "EC\\:64\\:C9\\:B8\\:A9\\:A1:ESP32-Web:100:11"
+  ],
+  "association": {
+    "returncode": 0,
+    "error": ""
+  },
+  "page": {
+    "error": "timed out"
+  },
+  "icmp": "PING 192.168.4.1 (192.168.4.1) 56(84) bytes of data.\n64 bytes from 192.168.4.1: icmp_seq=1 ttl=64 time=31.3 ms\n64 bytes from 192.168.4.1: icmp_seq=2 ttl=64 time=8.01 ms\n64 bytes from 192.168.4.1: icmp_seq=3 ttl=64 time=5.23 ms\n64 bytes from 192.168.4.1: icmp_seq=4 ttl=64 time=38.6 ms\n64 bytes from 192.168.4.1: icmp_seq=5 ttl=64 time=46.3 ms\n64 bytes from 192.168.4.1: icmp_seq=6 ttl=64 time=11.0 ms\n64 bytes from 192.168.4.1: icmp_seq=7 ttl=64 time=7.49 ms\n64 bytes from 192.168.4.1: icmp_seq=8 ttl=64 time=305 ms\n64 bytes from 192.168.4.1: icmp_seq=10 ttl=64 time=311 ms\n\n--- 192.168.4.1 ping statistics ---\n10 packets transmitted, 9 received, 10% packet loss, time 9051ms\nrtt min/avg/max/mdev = 5.232/84.977/311.464/120.274 ms\n",
+  "wifi_restored": true
+}

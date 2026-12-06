@@ -1,0 +1,30 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/web/index.html": {
+      "bytes": 47639,
+      "sha256": "45f8b6d758939ffc24f72b21156d8f8ce49ad3f47498833f7a421a0288f20abd"
+    }
+  },
+  "uploaded": {
+    "/web/index.html": {
+      "bytes": 48154,
+      "sha256": "9b06985e092026b146721035c497fff5d0d1e26907342714b340790bbd4b2695"
+    }
+  },
+  "committed": [
+    "/web/index.html"
+  ],
+  "boot_alert_verified": true,
+  "startup_ready": true,
+  "encoder_ui_name_mapping": true,
+  "live_chrome_check": {
+    "samples": 35,
+    "connected": 35,
+    "boot_ids": 1,
+    "status_requests": 37,
+    "ping_requests": 1,
+    "physical_motor_commands": false,
+    "camera_enabled": false
+  }
+}

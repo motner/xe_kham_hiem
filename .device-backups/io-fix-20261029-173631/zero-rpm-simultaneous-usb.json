@@ -1,0 +1,10 @@
+{
+  "seconds": 30.3,
+  "during_test_boot_headers": 0,
+  "during_test_brownouts": 0,
+  "during_test_traceback": false,
+  "during_test_http_io_errors": 0,
+  "during_test_tail": "",
+  "rpm": 0,
+  "motor_supply_off": true
+}

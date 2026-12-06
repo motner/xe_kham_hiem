@@ -1,0 +1,12 @@
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+Traceback (most recent call last):
+  File "<stdin>", line 69, in <module>
+  File "asyncio/core.py", line 1, in run
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "<stdin>", line 60, in health_run
+  File "main.py", line 75, in run
+  File "main.py", line 48, in load_html
+MemoryError: memory allocation failed, allocating 48640 bytes
+>

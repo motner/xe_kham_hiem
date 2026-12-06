@@ -1,0 +1,128 @@
+{
+  "target_bssid": "ec:64:c9:b8:a9:a1",
+  "samples": [
+    {
+      "boot": {
+        "uptime_ms": 15803,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 100,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 16783,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 101,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 17776,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 85,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 18779,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 89,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 19805,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 103,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 20779,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 85,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 21779,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 87,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 22778,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 84,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 23809,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 105,
+      "fault": null
+    },
+    {
+      "boot": {
+        "uptime_ms": 24780,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "f14d65c5b65e9877",
+        "raw_cause": 1
+      },
+      "ms": 76,
+      "fault": null
+    }
+  ],
+  "motor_commands_sent": false,
+  "radio": "wlo1      IEEE 802.11  ESSID:\"ESP32-Web\"  \n          Mode:Managed  Frequency:2.462 GHz  Access Point: EC:64:C9:B8:A9:A1   \n          Bit Rate=6 Mb/s   Tx-Power=3 dBm   \n          Retry short limit:7   RTS thr:off   Fragment thr:off\n          Power Management:off\n          Link Quality=70/70  Signal level=-35 dBm  \n          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0\n          Tx excessive retries:0  Invalid misc:0   Missed beacon:0\n\n",
+  "wifi_restored": true
+}

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['chai_nhua', 'lon']
+
+roboflow:
+  workspace: sang-n8sry
+  project: plastic-bottle-and-can-v2hyk
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sang-n8sry/plastic-bottle-and-can-v2hyk/dataset/1

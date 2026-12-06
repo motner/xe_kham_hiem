@@ -1,0 +1,10 @@
+{
+  "seconds": 37.3,
+  "api_started_s": 10.0,
+  "all_boot_headers": 1,
+  "during_api_boot_headers": 0,
+  "during_api_brownouts": 0,
+  "during_api_traceback": false,
+  "during_api_tail": "",
+  "motor_commands_sent": false
+}

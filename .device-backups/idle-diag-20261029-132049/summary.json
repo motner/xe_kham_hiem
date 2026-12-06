@@ -1,0 +1,17 @@
+{
+  "brownout_detector_messages": 45,
+  "boot_headers": 46,
+  "first_hardware_boot_from_usb_open_excluded": true,
+  "diagnostic_ready_reached": false,
+  "normal_web_ready_reached": false,
+  "physical_motor_commands_sent": false,
+  "temporary_program_flash_writes": false,
+  "monitor_ended": true,
+  "root_component_unconfirmed": [
+    "USB cable or connector",
+    "USB supply",
+    "board regulator",
+    "external loads/wiring"
+  ],
+  "finding": "Repeated hardware brownouts confirmed. Previous successful idle test does not establish long-term power stability."
+}

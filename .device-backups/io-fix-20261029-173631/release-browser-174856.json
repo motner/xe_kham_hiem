@@ -1,0 +1,11 @@
+{
+  "cycles": [],
+  "bssid": "ec:64:c9:b8:a9:a1",
+  "requested_rpm": 0,
+  "arm_control_stop_requests_sent": true,
+  "motor_movement_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "html_byte_verified_http": true,
+  "error": "{'exceptionId': 1, 'text': 'Uncaught (in promise) TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms', 'lineNumber': 0, 'columnNumber': 0, 'exception': {'type': 'object', 'subtype': 'error', 'className': 'Error', 'description': 'TimeoutError: ESP32 ch\u01b0a ph\u1ea3n h\u1ed3i /api/status sau 1200 ms\\n    at requestJSON (http://192.168.4.1/:308:19)\\n    at async <anonymous>:8:43', 'objectId': '-640292110229703222.1.1'}}",
+  "wifi_restored": true
+}

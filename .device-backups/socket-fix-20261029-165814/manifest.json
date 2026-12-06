@@ -1,0 +1,94 @@
+{
+  "board_id_expected": "ec64c9b8a9a0",
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "usb_only_buck_positive_disconnected": true,
+  "uploaded": {
+    "/web_server.py": {
+      "bytes": 9079,
+      "sha256": "3a7fcbb38a5ff819e6da45e8e31b99ac97c3f7775eb289feaa51350e8bbea1a1"
+    },
+    "/web/index.html": {
+      "bytes": 48458,
+      "sha256": "c9b6533ecc1de0d40370e59044b9c0fd7e40e644efffc67215617e2b0c9bc33a"
+    }
+  },
+  "backup": {
+    "/web_server.py": {
+      "bytes": 8870,
+      "sha256": "ecc9a9b99b5a9ca83589024e5d246532377a43479d2c767a2f6f4b80414e9195"
+    },
+    "/web/index.html": {
+      "bytes": 48154,
+      "sha256": "9b06985e092026b146721035c497fff5d0d1e26907342714b340790bbd4b2695"
+    }
+  },
+  "committed": [
+    "/web_server.py",
+    "/web/index.html"
+  ],
+  "board_id": "ec64c9b8a9a0",
+  "byte_verified": true,
+  "startup_ready": true,
+  "startup_brownout": false,
+  "verification": {
+    "host_unittest": 45,
+    "joystick_node": "passed",
+    "old_overload_regression": "failed before fix; passed after fix",
+    "socket_check": {
+      "file": "socket-check-170014.json",
+      "samples": 80,
+      "failures": 0,
+      "overload_closed": 6,
+      "boot_ids": [
+        "c5bc79dafa876a76"
+      ],
+      "html_byte_verified_http": true,
+      "wifi_restored": true
+    },
+    "browser": {
+      "file": "browser-170118.json",
+      "samples": 15,
+      "connected": 15,
+      "ready": 15,
+      "boot_ids": [
+        "c5bc79dafa876a76"
+      ],
+      "status_http": 200,
+      "render": "ok",
+      "wifi_restored": true
+    }
+  },
+  "limitation": "Idle/overload checks passed; connection while motors rotate not yet verified. Prior brownout evidence does not prove all later timeouts have the same cause.",
+  "next_step": "Await which device shows unresponsive page; computer is currently on home Wi-Fi, not ESP32-Web. No actual drive-test confirmation yet.",
+  "manual_test_usb_monitor": {
+    "seconds": 180.1,
+    "boot_headers": 1,
+    "brownouts": 0,
+    "traceback": false,
+    "startup_ready": true,
+    "agent_motor_commands_sent": false,
+    "test": "User manual joystick test; USB ESP32 supply, buck OUT+ disconnected; external motor supply enabled only by user."
+  },
+  "manual_motor_test_confirmed": false,
+  "latest_unresponsive_page_probe": {
+    "file": "unresponsive-web-probe-171033.json",
+    "http_successes": 12,
+    "http_samples": 12,
+    "page": {
+      "http": 200,
+      "bytes": 48458,
+      "matches_local": true
+    },
+    "boot": {
+      "uptime_ms": 169251,
+      "reason": "power_on",
+      "cause": 1,
+      "brownout": false,
+      "id": "e2c5bab40c5e1d2c",
+      "raw_cause": 1
+    },
+    "wifi_restored": true,
+    "pc_current_network": "Phong tang 2"
+  }
+}

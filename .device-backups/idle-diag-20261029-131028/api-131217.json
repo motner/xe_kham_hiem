@@ -1,0 +1,508 @@
+{
+  "samples": [
+    {
+      "boot": {
+        "uptime_ms": 62076,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 49.0,
+      "fault": null,
+      "ms": 105
+    },
+    {
+      "boot": {
+        "uptime_ms": 63127,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 52.0,
+      "fault": null,
+      "ms": 155
+    },
+    {
+      "boot": {
+        "uptime_ms": 64075,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 126
+    },
+    {
+      "boot": {
+        "uptime_ms": 65070,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 97
+    },
+    {
+      "boot": {
+        "uptime_ms": 66068,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 55.0,
+      "fault": null,
+      "ms": 101
+    },
+    {
+      "boot": {
+        "uptime_ms": 67073,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 42.0,
+      "fault": null,
+      "ms": 107
+    },
+    {
+      "boot": {
+        "uptime_ms": 68067,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 86
+    },
+    {
+      "boot": {
+        "uptime_ms": 69067,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 85
+    },
+    {
+      "boot": {
+        "uptime_ms": 70081,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 99
+    },
+    {
+      "boot": {
+        "uptime_ms": 71083,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 60.0,
+      "fault": null,
+      "ms": 104
+    },
+    {
+      "boot": {
+        "uptime_ms": 72074,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 94
+    },
+    {
+      "boot": {
+        "uptime_ms": 73067,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 83
+    },
+    {
+      "boot": {
+        "uptime_ms": 74067,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 40.0,
+      "fault": null,
+      "ms": 78
+    },
+    {
+      "boot": {
+        "uptime_ms": 75075,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 90
+    },
+    {
+      "boot": {
+        "uptime_ms": 76090,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 60.0,
+      "fault": null,
+      "ms": 107
+    },
+    {
+      "boot": {
+        "uptime_ms": 77076,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 60.0,
+      "fault": null,
+      "ms": 101
+    },
+    {
+      "boot": {
+        "uptime_ms": 78076,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 92
+    },
+    {
+      "boot": {
+        "uptime_ms": 79071,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 42.0,
+      "fault": null,
+      "ms": 82
+    },
+    {
+      "boot": {
+        "uptime_ms": 80070,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 52.0,
+      "fault": null,
+      "ms": 81
+    },
+    {
+      "boot": {
+        "uptime_ms": 81076,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 79
+    },
+    {
+      "boot": {
+        "uptime_ms": 82072,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 53.0,
+      "fault": null,
+      "ms": 85
+    },
+    {
+      "boot": {
+        "uptime_ms": 83068,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 83
+    },
+    {
+      "boot": {
+        "uptime_ms": 84076,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 40.0,
+      "fault": null,
+      "ms": 87
+    },
+    {
+      "boot": {
+        "uptime_ms": 85068,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 79
+    },
+    {
+      "boot": {
+        "uptime_ms": 86089,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 60.0,
+      "fault": null,
+      "ms": 94
+    },
+    {
+      "boot": {
+        "uptime_ms": 87073,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 78
+    },
+    {
+      "boot": {
+        "uptime_ms": 88072,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 81
+    },
+    {
+      "boot": {
+        "uptime_ms": 89097,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 38.0,
+      "fault": null,
+      "ms": 83
+    },
+    {
+      "boot": {
+        "uptime_ms": 90072,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 69
+    },
+    {
+      "boot": {
+        "uptime_ms": 91203,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 191
+    },
+    {
+      "boot": {
+        "uptime_ms": 92077,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 82
+    },
+    {
+      "boot": {
+        "uptime_ms": 93097,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 99
+    },
+    {
+      "boot": {
+        "uptime_ms": 94106,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 96
+    },
+    {
+      "boot": {
+        "uptime_ms": 95101,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 85
+    },
+    {
+      "boot": {
+        "uptime_ms": 96097,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 75
+    },
+    {
+      "boot": {
+        "uptime_ms": 97101,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 41.0,
+      "fault": null,
+      "ms": 81
+    },
+    {
+      "boot": {
+        "uptime_ms": 98098,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 51.0,
+      "fault": null,
+      "ms": 93
+    },
+    {
+      "boot": {
+        "uptime_ms": 99117,
+        "reason": "power_on",
+        "cause": 1,
+        "brownout": false,
+        "id": "a76f3fc0bca8a1ab",
+        "raw_cause": 1
+      },
+      "loop_ms": 50.0,
+      "fault": null,
+      "ms": 130
+    }
+  ],
+  "original_wifi": "Phong tang 2",
+  "motor_commands_sent": false,
+  "association": {
+    "code": 0,
+    "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/86)\n",
+    "err": ""
+  },
+  "radio_before": "wlo1      IEEE 802.11  ESSID:\"ESP32-Web\"  \n          Mode:Managed  Frequency:2.462 GHz  Access Point: 38:3E:51:6F:A3:61   \n          Bit Rate=6 Mb/s   Tx-Power=3 dBm   \n          Retry short limit:7   RTS thr:off   Fragment thr:off\n          Power Management:off\n          Link Quality=54/70  Signal level=-56 dBm  \n          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0\n          Tx excessive retries:0  Invalid misc:0   Missed beacon:0\n\n",
+  "radio_after": "wlo1      IEEE 802.11  ESSID:\"ESP32-Web\"  \n          Mode:Managed  Frequency:2.462 GHz  Access Point: 38:3E:51:6F:A3:61   \n          Bit Rate=135 Mb/s   Tx-Power=3 dBm   \n          Retry short limit:7   RTS thr:off   Fragment thr:off\n          Power Management:off\n          Link Quality=52/70  Signal level=-58 dBm  \n          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0\n          Tx excessive retries:0  Invalid misc:0   Missed beacon:0\n\n",
+  "restored": true
+}

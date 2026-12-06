@@ -1,0 +1,44 @@
+{
+  "board_id_expected": "ec64c9b8a9a0",
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "usb_only_buck_positive_disconnected": true,
+  "uploaded": {
+    "/web/index.html": {
+      "bytes": 48465,
+      "sha256": "716fd47bd83b3244274f7681b0f1cf260643936494d8c50696f24036e9682b56"
+    }
+  },
+  "backup": {
+    "/web/index.html": {
+      "bytes": 48458,
+      "sha256": "c9b6533ecc1de0d40370e59044b9c0fd7e40e644efffc67215617e2b0c9bc33a"
+    }
+  },
+  "committed": [
+    "/web/index.html"
+  ],
+  "board_id": "ec64c9b8a9a0",
+  "byte_verified": true,
+  "startup_ready": true,
+  "startup_brownout": false,
+  "verification": {
+    "host_unittest": 45,
+    "joystick_node": "passed including release/dead-zone/in-flight regressions",
+    "browser": {
+      "file": "release-browser-172208.json",
+      "cycles": 10,
+      "all_released": true,
+      "all_zero_idle_control_requests": true,
+      "boot_ids": [
+        "af35790162374fdc"
+      ],
+      "requested_rpm": 0,
+      "arm_control_stop_requests_sent": true,
+      "motor_movement_commands_sent": false,
+      "wifi_restored": true
+    }
+  },
+  "limitation": "Only zero-RPM actual mouse drag/release cycles tested; not yet verified with rotating wheels. Earlier intermittent ping/HTML timeout reproduced; root cause not fully established.",
+  "next_step": "USB monitor session 60014 running for user actual drive-release test; await ready then user observation."
+}

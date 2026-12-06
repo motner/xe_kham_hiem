@@ -1,0 +1,18 @@
+{
+  "original_connection": "Phong tang 2",
+  "expected_channel": 11,
+  "power_save_profile": "disable",
+  "motor_commands_sent": false,
+  "temporary_address": "192.168.4.10/24",
+  "other_device_at_192_168_4_2": false,
+  "neighbor_192_168_4_2": "192.168.4.2  INCOMPLETE",
+  "camera_probe_error": "<urlopen error [Errno 113] No route to host>",
+  "elapsed_seconds": 30.0,
+  "requests": 60,
+  "passed": 60,
+  "failures": [],
+  "max_latency_ms": 268.7,
+  "average_latency_ms": 91.1,
+  "link_info": "*:ESP32-Web:67:11",
+  "original_wifi_restored": true
+}

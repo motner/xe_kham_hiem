@@ -1,0 +1,103 @@
+{
+  "board_id_expected": "ec64c9b8a9a0",
+  "motor_commands_sent": false,
+  "motor_supply_off_user_confirmed": true,
+  "usb_only_buck_positive_disconnected": true,
+  "uploaded": {
+    "/http_transport.py": {
+      "bytes": 5298,
+      "sha256": "a333f5751fab6f1c97ab574ebe35889551f2d6fc8809878e3e02a04254782926"
+    },
+    "/web_server.py": {
+      "bytes": 10116,
+      "sha256": "6a869610a75152c7ca8708258f89a7ae7b6c741cfc2f439d89164c6694982978"
+    },
+    "/main.py": {
+      "bytes": 3541,
+      "sha256": "079e266794c9e4982bcf00b5762d90639712088d4ef01f6e7d31fd4675e66c85"
+    }
+  },
+  "backup": {
+    "/http_transport.py": {
+      "bytes": 5175,
+      "sha256": "fa9edb94438a889b099e484660eae5a4226a764181752ac63c3d51b8ec5967f9"
+    },
+    "/web_server.py": {
+      "bytes": 10040,
+      "sha256": "93d155f057d777b4c1d9d6bbba8b4a74e87ae736570a3636358b9bad5b01a026"
+    },
+    "/main.py": {
+      "bytes": 3260,
+      "sha256": "766db85b8ac0a00b48dded51e8503469dbd5f3fc85bb5b3511e0cdb8500bc5ee"
+    }
+  },
+  "committed": [
+    "/http_transport.py",
+    "/web_server.py",
+    "/main.py"
+  ],
+  "board_id": "ec64c9b8a9a0",
+  "byte_verified": true,
+  "startup_ready": true,
+  "startup_brownout": false,
+  "verification": {
+    "host_unittest_passed": 53,
+    "joystick_node": "passed; frontend unchanged since pass",
+    "fake_model_browser": {
+      "file": "fake-wheel-browser-181549.json",
+      "port": 8081,
+      "cycles": 30,
+      "all_online": true,
+      "all_idle_control_zero": true,
+      "no_gpio": true
+    },
+    "real_gpio_browser": {
+      "file": "release-browser-181915.json",
+      "port": 80,
+      "cycles": 10,
+      "requested_rpm": 0,
+      "all_online": true,
+      "all_released": true,
+      "all_idle_control_zero": true,
+      "boot_ids": [
+        "cb81b659c96e212e"
+      ],
+      "motor_movement_commands_sent": false,
+      "wifi_restored": true
+    },
+    "manual_drive_followup": {
+      "user_report": "Vẫn mất phản hồi hoặc mất Wi-Fi",
+      "issue_resolved": false,
+      "requested_test": "80 RPM forward for about one second, then release; wheels raised and camera off",
+      "user_test_timestamp_recorded": false,
+      "actual_wheel_movement_confirmed": false,
+      "usb_monitor_completed": true,
+      "usb_monitor_session_historical": "13978",
+      "usb_log_file": "manual-drive-usb.log",
+      "usb_summary_file": "manual-drive-usb.json",
+      "usb_summary": {
+        "seconds": 300.0,
+        "boot_headers": 1,
+        "brownouts": 0,
+        "traceback": false,
+        "startup_ready": true,
+        "agent_motor_commands_sent": false,
+        "test": "User manual joystick test; USB ESP32 supply, buck OUT+ disconnected; external motor supply enabled only by user."
+      },
+      "usb_log_bytes": 527,
+      "startup_boot_id": "b62fb8a3fee32c6c",
+      "http_io_error_logged": false,
+      "scope": "No further boot, brownout message or traceback in captured window; exact timing of user fault within window not established."
+    }
+  },
+  "hardware_enabled": true,
+  "config_deploy_backup": "../hardware-enable-20261029-181726",
+  "source_files_current": {
+    "http_transport.py": "a333f5751fab6f1c97ab574ebe35889551f2d6fc8809878e3e02a04254782926",
+    "web_server.py": "6a869610a75152c7ca8708258f89a7ae7b6c741cfc2f439d89164c6694982978",
+    "main.py": "079e266794c9e4982bcf00b5762d90639712088d4ef01f6e7d31fd4675e66c85",
+    "config.py": "51f73ff77111766df94ea5ca909fbb03ffec15c3191718ea096ce476a9decff0"
+  },
+  "limitations": "User still reports lost response or Wi-Fi after the final changes. Successful 0-RPM/model tests do not establish physical-drive stability. The completed 300-second USB window contains startup only; exact user-test timing is unrecorded. Do not attribute all failures to power, heap, EIO or a faulty board without further evidence.",
+  "next_step": "Preserve current fault state and perform read-only Wi-Fi/API/boot probe before serial/reset. USB monitor 13978 has completed; no active monitor. Confirm motor power off before deployment/wiring work. See docs/SESSION_LOG.md for current handoff; no new device test performed in documentation update."
+}

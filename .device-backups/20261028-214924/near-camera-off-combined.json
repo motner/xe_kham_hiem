@@ -1,0 +1,11 @@
+{
+  "motor_commands_sent": false,
+  "original_network": "Phong tang 2",
+  "serial_hupcl_initial": false,
+  "link_check_exit_code": 0,
+  "link_check_stdout": "CONNECTED: ESP32-Web. Applying temporary address 192.168.4.10 to avoid camera IP.\nRADIO: Power Management:off\nRADIO: Link Quality=58/70  Signal level=-52 dBm\nIP PROBE: {\"temporary_address\": \"192.168.4.10/24\", \"other_device_at_192_168_4_2\": false, \"neighbor_192_168_4_2\": \"192.168.4.2  INCOMPLETE\"}\nPROGRESS: 20 requests; 20 passed; 0 failed\nPROGRESS: 40 requests; 40 passed; 0 failed\nPROGRESS: 60 requests; 60 passed; 0 failed\nRESULT: {\"original_connection\": \"Phong tang 2\", \"expected_channel\": 11, \"power_save_profile\": \"disable\", \"motor_commands_sent\": false, \"temporary_address\": \"192.168.4.10/24\", \"other_device_at_192_168_4_2\": false, \"neighbor_192_168_4_2\": \"192.168.4.2  INCOMPLETE\", \"camera_probe_error\": \"<urlopen error [Errno 113] No route to host>\", \"elapsed_seconds\": 30.0, \"requests\": 60, \"passed\": 60, \"failures\": [], \"max_latency_ms\": 268.7, \"average_latency_ms\": 91.1, \"link_info\": \"*:ESP32-Web:67:11\"}\nOriginal Wi-Fi restored: True\n",
+  "link_check_stderr": "",
+  "brownouts": 0,
+  "boot_headers": 1,
+  "traceback": false
+}

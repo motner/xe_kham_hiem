@@ -1,0 +1,62 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4200
+load:0x40078000,len:15236
+load:0x40080400,len:3344
+entry 0x400805a8
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+DIAGNOSTIC_BOOT {'uptime_ms': 0, 'reason': 'power_on', 'cause': 1, 'brownout': False, 'id': 'a76f3fc0bca8a1ab', 'raw_cause': 1}
+DIAGNOSTIC_READY: normal web/PID, no drive commands
+HEALTH 2155 cpu 160000000 py_free 54880 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 27920, 26624, 27124)] clients 0 loop 0 fault None pm 1 stations []
+HEALTH 12177 cpu 160000000 py_free 54912 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 28260, 26624, 27124)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 22205 cpu 160000000 py_free 54304 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 27920, 26624, 27124)] clients 0 loop 60.0 fault None pm 1 stations []
+HEALTH 32225 cpu 160000000 py_free 54192 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 28260, 26624, 27124)] clients 0 loop 60.0 fault None pm 1 stations []
+HEALTH 42245 cpu 160000000 py_free 54000 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 28260, 26624, 27124)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 52279 cpu 160000000 py_free 53728 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 28260, 26624, 27124)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 62305 cpu 160000000 py_free 53728 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 28260, 26624, 27124)] clients 0 loop 60.0 fault None pm 1 stations []
+HEALTH 72329 cpu 160000000 py_free 40656 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23584, 22528, 18904)] clients 0 loop 60.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 82345 cpu 160000000 py_free 25584 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23584, 22528, 18316)] clients 0 loop 60.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 92375 cpu 160000000 py_free 38496 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23584, 22528, 18316)] clients 0 loop 50.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 102395 cpu 160000000 py_free 27456 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25540, 22528, 18304)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 112425 cpu 160000000 py_free 26336 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25540, 22528, 18304)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 122445 cpu 160000000 py_free 23120 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25540, 22528, 18304)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 132479 cpu 160000000 py_free 48560 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25540, 22528, 18304)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 142495 cpu 160000000 py_free 47472 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25540, 22528, 18304)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 152529 cpu 160000000 py_free 35456 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23376, 22528, 15900)] clients 0 loop 50.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 162555 cpu 160000000 py_free 25808 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23376, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 172575 cpu 160000000 py_free 37744 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23588, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 182595 cpu 160000000 py_free 38288 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 23588, 22528, 15900)] clients 0 loop 50.0 fault None pm 1 stations [(b'\xf4N\xb4\xb7\x1dY', None)]
+HEALTH 192615 cpu 160000000 py_free 32960 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 202635 cpu 160000000 py_free 31328 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 212655 cpu 160000000 py_free 27440 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 222675 cpu 160000000 py_free 24016 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25408, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 232695 cpu 160000000 py_free 49744 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 242715 cpu 160000000 py_free 45152 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 252735 cpu 160000000 py_free 43392 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 262755 cpu 160000000 py_free 41616 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 40.0 fault None pm 1 stations []
+HEALTH 272775 cpu 160000000 py_free 37008 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 282795 cpu 160000000 py_free 36080 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 25748, 22528, 15900)] clients 0 loop 50.0 fault None pm 1 stations []
+HEALTH 292819 cpu 160000000 py_free 33680 idf [(240, 4, 0, 4), (7288, 4, 0, 4), (15072, 4, 0, 4), (16648, 4, 0, 4), (84592, 4, 0, 4), (113840, 26384, 22528, 15900)] clients 0 loop 50.0 fault None pm 1 stations []
+Traceback (most recent call last):
+  File "<stdin>", line 30, in <module>
+  File "asyncio/core.py", line 1, in run
+  File "asyncio/core.py", line 1, in run_until_complete
+  File "asyncio/core.py", line 1, in wait_io_event
+KeyboardInterrupt: 
+>
+MPY: soft reboot
+W (303480) ledc: GPIO 14 is not usable, maybe conflict with others
+W (303480) ledc: GPIO 22 is not usable, maybe conflict with others
+W (303490) ledc: GPIO 19 is not usable, maybe conflict with others
+W (303490) ledc: GPIO 32 is not usable, maybe conflict with others
+I (303580) wifi:Total power save buffer number: 16
+Wi-Fi: ESP32-Web
+I (303590) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1
+Mo trinh duyet: http://192.168.4.1
+Boot: {'uptime_ms': 0, 'reason': 'soft_reset', 'cause': 5, 'brownout': False, 'id': 'b9e039b01bbaa3ea', 'raw_cause': 1}
+Web/PID san sang. Ctrl+C de dung tat ca dong co.

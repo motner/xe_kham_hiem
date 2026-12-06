@@ -1,0 +1,7 @@
+
+MPY: soft reboot
+HARDWARE_ENABLED=False: web hoat dong, khong khoi tao GPIO dong co.
+Wi-Fi: ESP32-Web
+Mo trinh duyet: http://192.168.4.1
+Boot: {'uptime_ms': 0, 'reason': 'soft_reset', 'cause': 5, 'brownout': False, 'id': '0134895e25c5b7b0', 'raw_cause': 1}
+Web/PID san sang. Ctrl+C de dung tat ca dong co.

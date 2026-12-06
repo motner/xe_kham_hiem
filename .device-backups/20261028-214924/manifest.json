@@ -1,0 +1,77 @@
+{
+  "port": "/dev/ttyUSB0",
+  "backup": {
+    "/config.py": {
+      "bytes": 6917,
+      "sha256": "dbed8b4ffb1e84289c3b75347da87292e24a7412cb947a58968774880312b6a6"
+    },
+    "/wifi.py": {
+      "bytes": 1836,
+      "sha256": "06fd666baa95f281bc68a7afdf5a6d73d822710d0c3e3de2ee718249b3a44444"
+    }
+  },
+  "uploaded": {
+    "/config.py": {
+      "bytes": 6999,
+      "sha256": "bb4242cbea38e622ca40519e3d8be23715714fa9c80ad376469c6a3205e2f457"
+    },
+    "/wifi.py": {
+      "bytes": 1883,
+      "sha256": "7dff3502388f81d29594a244f9b69306e0344b2bf3febe450f117a91c8c83a2b"
+    }
+  },
+  "committed": [
+    "/config.py",
+    "/wifi.py"
+  ],
+  "device_wifi_verified": true,
+  "startup_ready": true,
+  "host_network_profile": {
+    "name": "ESP32-Web",
+    "previous_powersave": 0,
+    "new_powersave": 2,
+    "verified_value": "disable",
+    "restore_command": "nmcli connection modify ESP32-Web 802-11-wireless.powersave 0"
+  },
+  "host_serial": {
+    "device": "/dev/ttyUSB0",
+    "previous_hupcl": true,
+    "new_hupcl": false,
+    "restore_command": "stty -F /dev/ttyUSB0 hupcl",
+    "note": "Espressif recommends disabling Linux HUPCL for reset-loop problems. Serial control lines were held false during probes."
+  },
+  "network_stability_verified": false,
+  "brownout_during_read_only_test": true,
+  "brownout_logs": [
+    "brownout-usb.log",
+    "brownout-link-check.json",
+    "brownout-api-check.json"
+  ],
+  "host_ipv4_profile": {
+    "name": "ESP32-Web",
+    "previous": {
+      "method": "auto",
+      "addresses": "",
+      "gateway": "",
+      "dns": ""
+    },
+    "new": {
+      "method": "manual",
+      "addresses": "192.168.4.10/24",
+      "gateway": "192.168.4.1",
+      "dns": ""
+    },
+    "reason": "Keep laptop address separate from the iPhone camera URL at 192.168.4.2; no confirmed IP conflict observed."
+  },
+  "near_camera_off_test": {
+    "requests": 60,
+    "passed": 60,
+    "mean_ms": 91.1,
+    "max_ms": 268.7,
+    "rssi_dbm": -52,
+    "brownouts": 0,
+    "motor_commands_sent": false,
+    "duration_seconds": 30,
+    "note": "Short near-range test only; earlier brownout remains unresolved."
+  }
+}

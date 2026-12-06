@@ -1,0 +1,631 @@
+{
+  "motor_supply_off_user_confirmed": true,
+  "requested_rpm": 0,
+  "ram_only_health": true,
+  "four_fake_wheels_no_gpio": true,
+  "browser_returncode": 0,
+  "health_rows": [
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 89568,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 90752,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 91760,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 92816,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 93600,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 94192,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 51.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 33264,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "boot",
+      "http_active": 0,
+      "free": 22128,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 76384,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 42.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 53200,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 1,
+      "loop_ms": 51.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 1,
+      "free": 27152,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 1,
+      "loop_ms": 52.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 1,
+      "free": 41680,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 1,
+      "loop_ms": 49.0,
+      "fault": null,
+      "armed": true,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "idle",
+      "http_active": 1,
+      "free": 64512,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 54.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 65168,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 52.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 57200,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 57552,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 1,
+      "loop_ms": 55.0,
+      "fault": null,
+      "armed": true,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "armed",
+      "http_active": 1,
+      "free": 34560,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 45.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 60064,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 39488,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 51.0,
+      "fault": null,
+      "armed": true,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "idle",
+      "http_active": 0,
+      "free": 68928,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 75200,
+      "ap": true,
+      "client_connected": true
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 62736,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 45984,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 29184,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 81520,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 64720,
+      "ap": true,
+      "client_connected": false
+    },
+    {
+      "sockets": 0,
+      "loop_ms": 50.0,
+      "fault": null,
+      "armed": false,
+      "pwm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "released",
+      "http_active": 0,
+      "free": 47968,
+      "ap": true,
+      "client_connected": false
+    }
+  ],
+  "restored_web_ready": true
+}

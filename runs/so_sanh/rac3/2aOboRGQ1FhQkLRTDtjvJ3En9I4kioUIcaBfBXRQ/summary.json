@@ -1,0 +1,58 @@
+{
+  "video": "videos/2aOboRGQ1FhQkLRTDtjvJ3En9I4kioUIcaBfBXRQ.mp4",
+  "frames": 528,
+  "fps_video": 29.94,
+  "conf_min": 0.5,
+  "process_fps": 62.4,
+  "frames_with": {
+    "chai_nhua": 173,
+    "lon": 147
+  },
+  "percent_frames_with": {
+    "chai_nhua": 32.8,
+    "lon": 27.8
+  },
+  "max_at_once": {
+    "chai_nhua": 1,
+    "lon": 1
+  },
+  "best_frames": [
+    {
+      "file": "best_chai_nhua_1.jpg",
+      "class": "chai_nhua",
+      "conf": 0.958,
+      "time_s": 0.73
+    },
+    {
+      "file": "best_chai_nhua_2.jpg",
+      "class": "chai_nhua",
+      "conf": 0.956,
+      "time_s": 1.74
+    },
+    {
+      "file": "best_chai_nhua_3.jpg",
+      "class": "chai_nhua",
+      "conf": 0.952,
+      "time_s": 16.93
+    },
+    {
+      "file": "best_lon_1.jpg",
+      "class": "lon",
+      "conf": 0.937,
+      "time_s": 3.27
+    },
+    {
+      "file": "best_lon_2.jpg",
+      "class": "lon",
+      "conf": 0.932,
+      "time_s": 15.03
+    },
+    {
+      "file": "best_lon_3.jpg",
+      "class": "lon",
+      "conf": 0.928,
+      "time_s": 16.2
+    }
+  ],
+  "output_video": "runs/so_sanh/rac3/2aOboRGQ1FhQkLRTDtjvJ3En9I4kioUIcaBfBXRQ/2aOboRGQ1FhQkLRTDtjvJ3En9I4kioUIcaBfBXRQ_yolo.mp4"
+}
