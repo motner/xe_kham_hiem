@@ -38,7 +38,7 @@
 /* Giao dien rung ram: chi CSS + SVG nhung san vi mang Wi-Fi cua xe khong co Internet. */
 :root{--bg:#10261a;--card:#fbf6e6;--ink:#1d2a1c;--muted:#655c43;--line:#e3d8b9;--teal:#2f6f43;--mint:#dfeec4;--red:#b23a22;--blue:#2f6f8f;--amber:#c07a1e}
 body{background:radial-gradient(1100px 600px at 80% -10%,#24513a 0,transparent 70%),radial-gradient(800px 500px at 0 100%,#1a3d2a 0,transparent 70%),var(--bg);background-attachment:fixed}
-h1,h2,.brand,.login-card h1{font-family:Georgia,"Times New Roman",serif}
+h1,h2,.brand,.login-card h1{font-family:"Times New Roman",Cambria,Georgia,serif}
 .sidebar{background:linear-gradient(180deg,#0b1d13,#17392a);color:#d6e3c4;border-right:1px solid #2c5a3f}
 .brand{letter-spacing:0;font-size:23px;color:#f6efdb}.brand-icon{background:#a7d65a;color:#173017;padding:4px 9px;font-size:18px;border-radius:50% 8px 50% 8px}
 .subbrand{color:#a9c58d;letter-spacing:1.5px}.nav{background:#234a33;border-color:#3f7450;color:#d9efb4}.side-label{color:#a9c58d}.side-note,.side-bottom{color:#bccfa8}.side-dot,.dot{background:#a7d65a}
@@ -441,7 +441,7 @@ function mapFromFirmware(data){
   mapClearAt(map.x,map.y);
   for(const [seq,x,y,sx,sy,hit=1] of data.scan?.points||[]){if(seq>map.scanSeq){map.scanSeq=seq;mapObserve(sx,sy,x,y,!!hit);}}
   map.dirty=true;
-  setMapStatus(data.imu?.ok?'Encoder + con quay':'Lỗi con quay (IMU)',true);
+  setMapStatus(data.imu?.ok?'':'Lỗi con quay (IMU)',true);
   updateReturnUi(data.nav);
   const scan=data.scan;
   $('map-scan').textContent=!scan?'Chưa bật HC-SR04 trong config.py.':!scan.seen_echo?'Chưa nhận tín hiệu HC-SR04: kiểm tra dây nếu đang có vật trong tầm 1,5 m.':(scan.front_cm===null?'Phía trước: trống trong tầm đo':'Phía trước: '+Math.round(scan.front_cm)+' cm')+' · đã quét '+scan.sweep_id+' lần';
@@ -455,7 +455,7 @@ function mapLive(wheels,data){
   if(map.last&&Math.abs(L-map.last[0])<2&&Math.abs(R-map.last[1])<2)mapStep(L-map.last[0],R-map.last[1]);
   map.last=[L,R];setMapStatus('Ước lượng từ encoder',true);
 }
-function setMapStatus(text,on){$('map-status').textContent=text;$('map-status').className='badge'+(on?'':' offline');}
+function setMapStatus(text,on){$('map-status').textContent=text;$('map-status').hidden=!text;$('map-status').className='badge'+(on?'':' offline');}
 function drawMap(){
   map.dirty=false;
   $('map-x').textContent=vn(map.x,2);$('map-y').textContent=vn(map.y,2);$('map-heading').textContent=Math.round(map.th*180/Math.PI);
@@ -499,7 +499,7 @@ function drawMap(){
 // cui goc p) cho khoang cach phia truoc va lech ngang, roi quay theo huong xe luc chup.
 const TRASH_MERGE=.3,TRASH_CONFIRM=3,TRASH_RANGE=3,CAM_OFFSET=.05,TRASH_NAMES={chai_nhua:'chai nhựa',lon:'lon'};
 // May tinh chay tools/yolo_bridge.py. Doi IP neu may tinh doi dia chi trong mang Wi-Fi phong.
-const YOLO_URL='http://192.168.0.119:8770';
+const YOLO_URL='http://192.168.0.112:8770';
 // Cach gan iPhone tren xe: cao so voi san (cm), goc cui xuong (do), goc nhin ngang cua camera (do).
 const yolo={on:false,url:YOLO_URL,height:12,pitch:10,fov:63,busy:false,seq:0,timer:null,fails:0,gen:0};
 function yoloGround(box,aspect){
