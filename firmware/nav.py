@@ -10,6 +10,7 @@ from odometry import wrap_angle
 
 _SETTLE_S = 0.3   # Dung han sau khi xoay: het da roi moi do lai goc.
 _FINE_DEG = 30     # Con lech it hon muc nay: xoay tung nhip ngan roi dung do lai.
+_MOVING_DPS = 15   # Gyro quay nhanh hon muc nay (do/giay) moi coi la xe da bat dau xoay.
 
 
 class Navigator:
@@ -70,7 +71,10 @@ class Navigator:
             crossed = self.last_err is not None and err * self.last_err < 0
             rate = 0.0 if self.last_th is None else abs(wrap_angle(pose.th - self.last_th)) / dt if dt > 0 else 0.0
             self.last_err, self.last_th = err, pose.th
-            self.turn_time += dt
+            # Chi tinh thoi gian nhip xoay khi gyro thay xe da quay that: banh con dang
+            # tang toc/thang ma sat tinh thi chua tinh, neu khong nhip ket thuc truoc khi xe nhuc nhich.
+            if rate >= math.radians(_MOVING_DPS):
+                self.turn_time += dt
             # Dung som theo toc do xoay: banh con quay theo da sau khi cat dien.
             lead = rate * cfg.RETURN_TURN_LEAD_S
             burst_over = self.burst is not None and self.turn_time >= self.burst
