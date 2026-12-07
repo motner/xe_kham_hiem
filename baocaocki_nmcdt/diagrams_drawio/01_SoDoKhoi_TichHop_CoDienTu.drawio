@@ -1,59 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mxfile host="app.diagrams.net" modified="2026-11-26T14:00:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+<mxfile host="app.diagrams.net" modified="2026-12-07T08:00:00.000Z" agent="Antigravity" version="24.0.0" type="device">
   <diagram id="d1_mechatronics" name="1. Tich hop Co dien tu">
     <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="2" value="SƠ ĐỒ KHỐI TÍCH HỢP CƠ ĐIỆN TỬ HỆ THỐNG ROBOT TỰ HÀNH 4 BÁNH (CHỦ ĐỀ 3)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontFamily=Helvetica;fontColor=#1C2833;" vertex="1" parent="1">
+        <mxCell id="2" value="SƠ ĐỒ KHỐI TÍCH HỢP CƠ ĐIỆN TỬ ROBOT TỰ HÀNH 4 BÁNH (4 CHỨC NĂNG)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=15;fontStyle=1;fontFamily=Helvetica;fontColor=#1C2833;" vertex="1" parent="1">
           <mxGeometry x="40" y="15" width="1080" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="3" value="&lt;b&gt;MIỀN NGUỒN &amp;amp; CÔNG SUẤT&lt;/b&gt;&lt;br/&gt;• Pin Li-ion 7.4V–12V&lt;br/&gt;• Buck 5V (Servo, HC-SR04)&lt;br/&gt;• Ổn áp 3.3V (ESP32, Encoder)&lt;br/&gt;• Chung GND toàn mạch" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="50" y="90" width="260" height="130" as="geometry" />
+        <mxCell id="3" value="&lt;b&gt;MIỀN NGUỒN &amp;amp; CÔNG SUẤT&lt;/b&gt;&lt;br/&gt;• Pin 7,4V #1 → 2×L298N &amp;amp; 4 Motor&lt;br/&gt;• Pin 7,4V #2 → Buck 5V → ESP32 VIN&lt;br/&gt;• 5V L298N → SG90, HC-SR04&lt;br/&gt;• 3,3V → IMU GY-521, 4×Encoder | Chung GND" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="280" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="4" value="&lt;b&gt;MIỀN ĐIỀU KHIỂN &amp;amp; TRUYỀN THÔNG&lt;/b&gt;&lt;br/&gt;• ESP32-WROOM (MicroPython asyncio)&lt;br/&gt;• Vòng điều khiển PID 4 bánh (50 ms)&lt;br/&gt;• Định vị Odometry &amp;amp; Bản đồ 2D&lt;br/&gt;• Tránh vật cản &amp;amp; Tìm đường A*&lt;br/&gt;• Wi-Fi AP Web Server (192.168.4.1)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="410" y="80" width="320" height="150" as="geometry" />
+        <mxCell id="4" value="&lt;b&gt;MIỀN ĐIỀU KHIỂN NHÚNG (ESP32)&lt;/b&gt;&lt;br/&gt;• ESP32-WROOM (MicroPython asyncio)&lt;br/&gt;• PID 4 bánh 50 ms + PD giữ hướng IMU&lt;br/&gt;• Odometry (Encoder+Gyro) &amp;amp; Quét 13 góc&lt;br/&gt;• Bám mốc quay về (nav.py, dừng &amp;lt;25cm)&lt;br/&gt;• Điều khiển 2 LED &amp;amp; Wi-Fi HTTP Server" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#1E5AA8;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="395" y="75" width="340" height="155" as="geometry" />
         </mxCell>
-        <mxCell id="5" value="&lt;b&gt;GIAO DIỆN NGƯỜI - MÁY (HMI)&lt;/b&gt;&lt;br/&gt;• Web Dashboard (Joystick + Bản đồ 2D)&lt;br/&gt;• Camera IP iPhone (MJPEG Stream)&lt;br/&gt;• Xác thực phiên &amp;amp; Cảnh báo Brownout&lt;br/&gt;• Chế độ: Thủ công / Tự hành" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="830" y="90" width="280" height="130" as="geometry" />
+        <mxCell id="5" value="&lt;b&gt;LAPTOP: WEB HMI &amp;amp; AI YOLO11N&lt;/b&gt;&lt;br/&gt;• Joystick, Bản đồ lưới 2D (ô 5 cm)&lt;br/&gt;• A* tìm đường quay về (0,0) → gửi mốc&lt;br/&gt;• yolo_bridge.py chạy YOLO11n (≥ 85%)&lt;br/&gt;• Ước tính tọa độ chai nhựa/lon lên bản đồ" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="815" y="75" width="310" height="155" as="geometry" />
         </mxCell>
-        <mxCell id="6" value="&lt;b&gt;MẠCH CÔNG SUẤT &amp;amp; CHẤP HÀNH&lt;/b&gt;&lt;br/&gt;• 2× Driver cầu H L298N (4 kênh)&lt;br/&gt;• IN1/IN2 + PWM 1 kHz (0–100%)&lt;br/&gt;• 4× Động cơ DC giảm tốc (TT)&lt;br/&gt;• 1× Servo SG90 (PWM 50 Hz)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="50" y="320" width="260" height="150" as="geometry" />
+        <mxCell id="6" value="&lt;b&gt;MẠCH CÔNG SUẤT &amp;amp; CHẤP HÀNH&lt;/b&gt;&lt;br/&gt;• 2× L298N (4 kênh PWM 1 kHz)&lt;br/&gt;• 4× Động cơ DC giảm tốc (TT)&lt;br/&gt;• 1× Servo SG90 (PWM 50 Hz)&lt;br/&gt;• 2× LED (220 Ω): Xanh (GPIO2), Đỏ (GPIO12)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="280" height="150" as="geometry" />
         </mxCell>
-        <mxCell id="7" value="&lt;b&gt;MIỀN CƠ KHÍ &amp;amp; ĐỘNG LỰC HỌC&lt;/b&gt;&lt;br/&gt;• Khung gầm 4 bánh vi sai (Skid-Steer)&lt;br/&gt;• Bánh D = 65 mm, vệt B = 0.20 m&lt;br/&gt;• 4× Đĩa quang 20 khe đồng trục&lt;br/&gt;• Giá đỡ xoay cảm biến (offset 8 cm)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="410" y="560" width="320" height="140" as="geometry" />
+        <mxCell id="7" value="&lt;b&gt;MIỀN CƠ KHÍ &amp;amp; ĐỘNG LỰC HỌC&lt;/b&gt;&lt;br/&gt;• Khung gầm 4 bánh vi sai (Skid-Steer)&lt;br/&gt;• Bánh D = 65 mm, đĩa quang 20 khe&lt;br/&gt;• Giá đỡ SG90 + HC-SR04 (offset 8 cm)&lt;br/&gt;• Giá đỡ Camera iPhone cao 15 cm nhìn thẳng" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="395" y="565" width="340" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="8" value="&lt;b&gt;MIỀN CẢM BIẾN &amp;amp; PHẢN HỒI&lt;/b&gt;&lt;br/&gt;• 4× Encoder quang 1 kênh (GPIO 34,35,36,39)&lt;br/&gt;• 1× Siêu âm HC-SR04 (TRIG 13, ECHO 18)&lt;br/&gt;• Cầu chia áp 5V → 3.33V cho ECHO&lt;br/&gt;• Tầm quét 2–150 cm, góc [-60°..+60°]" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d0cee2;strokeColor=#56517e;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="820" y="320" width="290" height="150" as="geometry" />
+        <mxCell id="8" value="&lt;b&gt;MIỀN CẢM BIẾN &amp;amp; THỊ GIÁC&lt;/b&gt;&lt;br/&gt;• 4× Encoder quang (GPIO 34,35,36,39)&lt;br/&gt;• 1× IMU GY-521 (I2C: SDA 5, SCL 15)&lt;br/&gt;• 1× HC-SR04 (TRIG 13, ECHO 18 chia áp)&lt;br/&gt;• 1× Camera iPhone (cao 15 cm, MJPEG)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d0cee2;strokeColor=#56517e;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="815" y="320" width="310" height="150" as="geometry" />
         </mxCell>
-        <mxCell id="9" value="&lt;b&gt;MÔI TRƯỜNG 2D THỰC TẾ&lt;/b&gt;&lt;br/&gt;Mặt sàn, vật cản tĩnh/động, lực ma sát lăn" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.8;fontSize=12;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="830" y="575" width="270" height="110" as="geometry" />
+        <mxCell id="9" value="&lt;b&gt;MÔI TRƯỜNG 2D THỰC TẾ&lt;/b&gt;&lt;br/&gt;Mặt sàn, vật cản, chai nhựa &amp;amp; lon" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.8;fontSize=11.5;fontFamily=Helvetica;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="825" y="580" width="290" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="10" value="Nguồn 7.4-12V &amp; 5V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="6">
+        <mxCell id="10" value="Pin 7,4V &amp; 5V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="11" value="Nguồn 3.3V / 5V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
+        <mxCell id="11" value="Buck 5V" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.8;fontColor=#C0392B;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="12" value="Wi-Fi HTTP/JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="5">
+        <mxCell id="12" value="Wi-Fi HTTP/JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="13" value="PWM + IN1/IN2 &amp; Servo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="6">
+        <mxCell id="13" value="PWM, Servo, LED" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="14" value="Xung IRQ &amp; Echo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="8" target="4">
+        <mxCell id="14" value="IRQ, I2C, Echo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5AA8;strokeWidth=1.8;fontColor=#1E5AA8;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="8" target="4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="15" value="Mô-men 4 bánh &amp; Góc Servo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="6" target="7">
+        <mxCell id="15" value="MJPEG iPhone" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=1.8;fontColor=#7D3C98;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="8" target="5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="16" value="Quay đĩa 20 khe &amp; Hướng tia" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="8">
+        <mxCell id="16" value="Mô-men &amp; Góc Servo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="6" target="7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="17" value="Lực bám / Tương tác" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="9">
+        <mxCell id="17" value="Đĩa 20 khe &amp; Chuyển động" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="18" value="Sóng siêu âm phản xạ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#148F77;strokeWidth=1.8;fontColor=#148F77;fontSize=11;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="9" target="8">
+        <mxCell id="18" value="Ma sát lăn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;fontColor=#1E8449;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=classic;startFill=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="7" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Sóng &amp; Hình ảnh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#148F77;strokeWidth=1.8;fontColor=#148F77;fontSize=10.5;fontStyle=1;endArrow=classic;endFill=1;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="9" target="8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
